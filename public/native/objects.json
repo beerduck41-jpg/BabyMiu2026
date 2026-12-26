@@ -1,0 +1,1574 @@
+{
+  "rects": {
+    "R17-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "R17-head": [
+      53,
+      51,
+      910,
+      51
+    ],
+    "R17-pretty": [
+      58,
+      140,
+      687,
+      155
+    ],
+    "R17-viral": [
+      138,
+      274,
+      401,
+      156
+    ],
+    "R17-reflect": [
+      58,
+      229,
+      687,
+      356
+    ],
+    "R17-number": [
+      552,
+      350,
+      438,
+      97
+    ],
+    "R17-film": [
+      556,
+      556,
+      472,
+      678
+    ],
+    "R17-stat": [
+      556,
+      1256,
+      470,
+      102
+    ],
+    "R17-hand": [
+      60,
+      1381,
+      959,
+      76
+    ],
+    "R17-next": [
+      690,
+      1784,
+      329,
+      92
+    ],
+    "new-cursor": [
+      951.557,
+      1330.669,
+      60.804,
+      63.927
+    ],
+    "stat-heart": [
+      964.0,
+      1280.0,
+      38.0,
+      37.0
+    ],
+    "mini-heart": [
+      523.0,
+      506.0,
+      16.0,
+      17.0
+    ],
+    "R03-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "R03-head": [
+      858,
+      191,
+      113,
+      42
+    ],
+    "R03-title": [
+      66,
+      74,
+      953,
+      379
+    ],
+    "R03-reflect": [
+      66,
+      219,
+      953,
+      346
+    ],
+    "R03-hero": [
+      0,
+      392,
+      540,
+      794
+    ],
+    "R03-map": [
+      515,
+      463,
+      511,
+      375
+    ],
+    "R03-city1": [
+      737,
+      607,
+      292,
+      421
+    ],
+    "R03-route1": [
+      751,
+      627,
+      116,
+      42
+    ],
+    "R03-city2": [
+      480,
+      645,
+      307,
+      492
+    ],
+    "R03-route2": [
+      645,
+      559,
+      102,
+      95
+    ],
+    "R03-city3": [
+      637,
+      547,
+      424,
+      715
+    ],
+    "R03-route3": [
+      653,
+      570,
+      216,
+      194
+    ],
+    "R03-city4": [
+      488,
+      746,
+      411,
+      651
+    ],
+    "R03-archive": [
+      57,
+      1200,
+      462,
+      261
+    ],
+    "R03-decor": [
+      456,
+      844,
+      563,
+      651
+    ],
+    "R03-hand": [
+      548,
+      1462,
+      395,
+      52
+    ],
+    "R03-next": [
+      690,
+      1784,
+      330,
+      92
+    ],
+    "R10-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "R10-head": [
+      61,
+      77,
+      966,
+      53
+    ],
+    "R10-title": [
+      63,
+      498,
+      370,
+      66
+    ],
+    "R10-detail": [
+      61,
+      1585,
+      448,
+      2
+    ],
+    "R10-next": [
+      690,
+      1784,
+      329,
+      92
+    ],
+    "brand-1": [
+      61.0,
+      631.0,
+      306.0,
+      490.0
+    ],
+    "brand-full-1": [
+      -55.28,
+      631.0,
+      510.0,
+      408.0
+    ],
+    "brand-2": [
+      387.0,
+      631.0,
+      306.0,
+      490.0
+    ],
+    "brand-full-2": [
+      387.0,
+      631.0,
+      306.0,
+      408.0
+    ],
+    "brand-3": [
+      713.0,
+      631.0,
+      306.0,
+      490.0
+    ],
+    "brand-full-3": [
+      699.472,
+      631.0,
+      333.057,
+      408.0
+    ],
+    "brand-4": [
+      1053.601,
+      631.0,
+      306.0,
+      490.0
+    ],
+    "brand-full-4": [
+      1053.601,
+      631.024,
+      306.0,
+      408.0
+    ],
+    "brand-5": [
+      1379.601,
+      631.0,
+      306.0,
+      490.0
+    ],
+    "brand-full-5": [
+      1369.242,
+      631.024,
+      326.719,
+      408.0
+    ],
+    "R13-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "R13-head": [
+      52,
+      54,
+      939,
+      50
+    ],
+    "R13-title": [
+      58,
+      141,
+      829,
+      328
+    ],
+    "R13-reflect": [
+      58,
+      230,
+      829,
+      346
+    ],
+    "R13-hero": [
+      359,
+      538,
+      555,
+      714
+    ],
+    "R13-pout": [
+      58,
+      569,
+      301,
+      369
+    ],
+    "R13-adult": [
+      870,
+      653,
+      187,
+      245
+    ],
+    "R13-ice": [
+      51,
+      893,
+      280,
+      280
+    ],
+    "R13-bow": [
+      178,
+      996,
+      212,
+      252
+    ],
+    "R13-decor": [
+      49,
+      305,
+      966,
+      1008
+    ],
+    "R13-cake": [
+      784,
+      1145,
+      202,
+      106
+    ],
+    "R13-candle": [
+      834,
+      1093,
+      101,
+      72
+    ],
+    "R13-wish": [
+      768,
+      1255,
+      220,
+      41
+    ],
+    "R13-letter": [
+      54,
+      1334,
+      970,
+      425
+    ],
+    "R13-next": [
+      690,
+      1784,
+      329,
+      92
+    ],
+    "wish-flames": [
+      847.052,
+      1058.484,
+      74.562,
+      37.271
+    ],
+    "R14-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "R14-head": [
+      53,
+      65,
+      891,
+      47
+    ],
+    "R14-title": [
+      53,
+      140,
+      793,
+      311
+    ],
+    "R14-reflect": [
+      53,
+      306,
+      793,
+      172
+    ],
+    "R14-clapbase": [
+      870,
+      335,
+      145,
+      76
+    ],
+    "R14-subtitle": [
+      60,
+      424,
+      653,
+      31
+    ],
+    "R14-monitor": [
+      70,
+      489,
+      695,
+      511
+    ],
+    "R14-film1": [
+      816,
+      490,
+      191,
+      277
+    ],
+    "R14-film2": [
+      816,
+      780,
+      192,
+      209
+    ],
+    "R14-night": [
+      57,
+      1016,
+      378,
+      214
+    ],
+    "R14-off": [
+      451,
+      1008,
+      562,
+      221
+    ],
+    "R14-hand": [
+      56,
+      1808,
+      429,
+      93
+    ],
+    "R14-next": [
+      695,
+      1795,
+      331,
+      88
+    ],
+    "clap-top": [
+      865.843,
+      291.976,
+      143.523,
+      44.562
+    ],
+    "clap-rec": [
+      693.415,
+      551.414,
+      7.2,
+      7.2
+    ],
+    "monitor-full": [
+      70.015,
+      509.204,
+      695.0,
+      463.62
+    ],
+    "film1-full": [
+      816.015,
+      506.139,
+      191.0,
+      238.75
+    ],
+    "film2-full": [
+      813.132,
+      636.147,
+      389.208,
+      486.509
+    ],
+    "night-full": [
+      71.255,
+      1024.452,
+      346.688,
+      204.716
+    ],
+    "off-full": [
+      435.873,
+      975.271,
+      318.729,
+      464.351
+    ],
+    "R15-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "R15-head": [
+      54,
+      63,
+      985,
+      51
+    ],
+    "R15-title": [
+      51,
+      136,
+      844,
+      284
+    ],
+    "R15-reflect": [
+      51,
+      255,
+      844,
+      179
+    ],
+    "R15-hero": [
+      64,
+      446,
+      462,
+      768
+    ],
+    "R15-cover": [
+      554,
+      426,
+      450,
+      519
+    ],
+    "R15-article": [
+      541,
+      944,
+      227,
+      302
+    ],
+    "R15-asean": [
+      775,
+      918,
+      258,
+      332
+    ],
+    "R15-runway": [
+      59,
+      1000,
+      203,
+      243
+    ],
+    "R15-detail": [
+      429,
+      392,
+      589,
+      897
+    ],
+    "R15-hand": [
+      56,
+      1819,
+      472,
+      79
+    ],
+    "R15-next": [
+      695,
+      1795,
+      331,
+      88
+    ],
+    "thai-full": [
+      64.0,
+      436.034,
+      462.0,
+      810.082
+    ],
+    "elle-cover-full": [
+      583.129,
+      479.502,
+      386.279,
+      437.354
+    ],
+    "elle-article-full": [
+      554.155,
+      974.654,
+      191.587,
+      249.091
+    ],
+    "asean-full": [
+      782.775,
+      962.485,
+      233.382,
+      482.319
+    ],
+    "runway-full": [
+      9.755,
+      1006.087,
+      312.141,
+      371.962
+    ],
+    "wheel-latest": [
+      635.0,
+      57.0,
+      1762.0,
+      1762.0
+    ],
+    "end-mark": [
+      73.946,
+      1672.635,
+      928.805,
+      141.301
+    ],
+    "R02-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "R02-head": [
+      858,
+      188,
+      126,
+      43
+    ],
+    "R02-title": [
+      61,
+      70,
+      773,
+      367
+    ],
+    "R02-reflect": [
+      61,
+      203,
+      773,
+      433
+    ],
+    "R02-hero": [
+      435,
+      324,
+      470,
+      1254
+    ],
+    "R02-date": [
+      67,
+      508,
+      339,
+      416
+    ],
+    "R02-paris": [
+      791,
+      815,
+      247,
+      296
+    ],
+    "R02-close": [
+      53,
+      953,
+      307,
+      322
+    ],
+    "R02-tweed": [
+      812,
+      1110,
+      223,
+      223
+    ],
+    "R02-archive": [
+      68,
+      1253,
+      457,
+      255
+    ],
+    "R02-decor": [
+      367,
+      1016,
+      653,
+      468
+    ],
+    "R02-hand": [
+      603,
+      1450,
+      375,
+      52
+    ],
+    "paris-archive-1": [
+      96.067,
+      1247.903,
+      211.786,
+      186.841
+    ],
+    "paris-archive-2": [
+      258.271,
+      1255.604,
+      218.98,
+      197.269
+    ],
+    "R12-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "R12-head": [
+      60,
+      78,
+      961,
+      46
+    ],
+    "R12-title": [
+      59,
+      179,
+      927,
+      128
+    ],
+    "R12-player": [
+      52,
+      358,
+      977,
+      801
+    ],
+    "R12-prompt": [
+      55,
+      1224,
+      972,
+      36
+    ],
+    "R12-note": [
+      56,
+      1662,
+      573,
+      57
+    ],
+    "R12-next": [
+      690,
+      1784,
+      329,
+      92
+    ],
+    "tape-1": [
+      54.049,
+      1290.0,
+      182.0,
+      274.0
+    ],
+    "tape-2": [
+      251.049,
+      1290.0,
+      182.0,
+      274.0
+    ],
+    "tape-3": [
+      448.049,
+      1290.0,
+      182.0,
+      274.0
+    ],
+    "tape-4": [
+      645.049,
+      1290.0,
+      182.0,
+      274.0
+    ],
+    "tape-5": [
+      842.049,
+      1290.0,
+      182.0,
+      274.0
+    ],
+    "tape-6": [
+      1149.838,
+      1290.0,
+      182.0,
+      274.0
+    ],
+    "R16-head": [
+      55,
+      60,
+      939,
+      47
+    ],
+    "R16-title": [
+      54,
+      136,
+      842,
+      304
+    ],
+    "R16-detail": [
+      55,
+      457,
+      432,
+      71
+    ],
+    "R16-live": [
+      53,
+      546,
+      521,
+      680
+    ],
+    "R16-black": [
+      52,
+      923,
+      174,
+      248
+    ],
+    "R16-white": [
+      228,
+      945,
+      163,
+      226
+    ],
+    "R16-mic": [
+      392,
+      964,
+      138,
+      207
+    ],
+    "R16-farewell": [
+      706,
+      1213,
+      373,
+      525
+    ],
+    "R16-hero": [
+      538,
+      451,
+      490,
+      737
+    ],
+    "R16-hand": [
+      55,
+      1794,
+      534,
+      103
+    ],
+    "R16-next": [
+      695,
+      1795,
+      331,
+      88
+    ],
+    "R18-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "R18-head": [
+      54,
+      51,
+      946,
+      49
+    ],
+    "R18-title": [
+      56,
+      137,
+      967,
+      262
+    ],
+    "R18-reflect": [
+      56,
+      400,
+      722,
+      119
+    ],
+    "R18-label": [
+      100,
+      739,
+      877,
+      15
+    ],
+    "R18-social": [
+      58,
+      517,
+      958,
+      939
+    ],
+    "R18-hand": [
+      59,
+      1445,
+      518,
+      92
+    ],
+    "R18-next": [
+      690,
+      1784,
+      329,
+      92
+    ],
+    "num-outline": [
+      172.275,
+      352.328,
+      766.857,
+      479.114
+    ],
+    "num-final": [
+      148.0,
+      374.052,
+      765.407,
+      477.665
+    ],
+    "instagram-full": [
+      134.0,
+      919.424,
+      812.0,
+      445.152
+    ],
+    "glyph-0": [
+      148.0,
+      374.052,
+      198.491,
+      477.665
+    ],
+    "glyph-1": [
+      148.0,
+      374.052,
+      198.491,
+      477.665
+    ],
+    "glyph-2": [
+      148.0,
+      374.052,
+      198.491,
+      477.665
+    ],
+    "glyph-3": [
+      148.0,
+      374.052,
+      198.491,
+      477.665
+    ],
+    "glyph-4": [
+      148.0,
+      374.052,
+      198.491,
+      477.665
+    ],
+    "glyph-5": [
+      148.0,
+      374.052,
+      198.491,
+      477.665
+    ],
+    "glyph-6": [
+      148.0,
+      374.052,
+      198.491,
+      477.665
+    ],
+    "glyph-7": [
+      148.0,
+      374.052,
+      198.491,
+      477.665
+    ],
+    "glyph-8": [
+      148.0,
+      374.052,
+      198.491,
+      477.665
+    ],
+    "glyph-9": [
+      148.0,
+      374.052,
+      198.491,
+      477.665
+    ],
+    "glyph-m": [
+      148.0,
+      374.052,
+      323.798,
+      477.665
+    ],
+    "R08-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "R08-head": [
+      56,
+      54,
+      563,
+      42
+    ],
+    "R08-title": [
+      45,
+      175,
+      628,
+      287
+    ],
+    "R08-hero": [
+      14,
+      517,
+      873,
+      1095
+    ],
+    "R08-hand": [
+      59,
+      1707,
+      489,
+      33
+    ],
+    "R08-next": [
+      690,
+      1784,
+      329,
+      92
+    ],
+    "R04-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "R04-head": [
+      858,
+      189,
+      146,
+      44
+    ],
+    "R04-title": [
+      60,
+      104,
+      967,
+      358
+    ],
+    "R04-reflect": [
+      60,
+      190,
+      967,
+      414
+    ],
+    "R04-hero": [
+      280,
+      376,
+      800,
+      715
+    ],
+    "R04-date": [
+      66,
+      467,
+      286,
+      387
+    ],
+    "R04-detail": [
+      65,
+      892,
+      247,
+      206
+    ],
+    "R04-right1": [
+      805,
+      895,
+      220,
+      288
+    ],
+    "R04-film": [
+      67,
+      1065,
+      647,
+      432
+    ],
+    "R04-right2": [
+      620,
+      1232,
+      206,
+      178
+    ],
+    "R04-right3": [
+      778,
+      1219,
+      217,
+      176
+    ],
+    "R04-detail2": [
+      523,
+      1171,
+      482,
+      352
+    ],
+    "R04-decor": [
+      554,
+      1087,
+      490,
+      464
+    ],
+    "R04-hand": [
+      69,
+      1508,
+      479,
+      50
+    ],
+    "R04-next": [
+      690,
+      1784,
+      329,
+      92
+    ],
+    "R05-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "R05-head": [
+      849,
+      189,
+      115,
+      47
+    ],
+    "R05-title": [
+      69,
+      44,
+      911,
+      373
+    ],
+    "R05-reflect": [
+      69,
+      173,
+      911,
+      401
+    ],
+    "R05-hero": [
+      0,
+      373,
+      613,
+      827
+    ],
+    "R05-date": [
+      0,
+      322,
+      1039,
+      572
+    ],
+    "R05-tv": [
+      404,
+      716,
+      613,
+      499
+    ],
+    "R05-channel": [
+      444,
+      863,
+      400,
+      300
+    ],
+    "R05-left": [
+      43,
+      962,
+      328,
+      318
+    ],
+    "R05-right": [
+      790,
+      1216,
+      253,
+      268
+    ],
+    "R05-cute": [
+      518,
+      1219,
+      271,
+      241
+    ],
+    "R05-archive": [
+      70,
+      1227,
+      408,
+      316
+    ],
+    "R05-decor": [
+      427,
+      751,
+      586,
+      826
+    ],
+    "R05-hand": [
+      550,
+      1499,
+      413,
+      55
+    ],
+    "R05-next": [
+      690,
+      1784,
+      329,
+      92
+    ],
+    "R19-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "legacy-nav-01": [
+      690,
+      1784,
+      329,
+      92
+    ],
+    "legacy-nav-02": [
+      690,
+      1784,
+      329,
+      92
+    ],
+    "legacy-nav-07": [
+      711,
+      1702,
+      329,
+      91
+    ],
+    "legacy-nav-09": [
+      690,
+      1784,
+      329,
+      92
+    ],
+    "legacy-nav-11": [
+      690,
+      1785,
+      330,
+      92
+    ],
+    "glyph-dot": [
+      148,
+      374,
+      99.246,
+      477.665
+    ],
+    "fashion-foreground": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "birthday-stars": [
+      49.01,
+      515.993,
+      928.088,
+      443.088
+    ],
+    "R17-video-frame": [
+      52,
+      468,
+      476,
+      860
+    ],
+    "R17-video-cover": [
+      70,
+      585,
+      432,
+      576
+    ],
+    "R17-video-controls": [
+      86,
+      1219,
+      396,
+      40
+    ],
+    "R13-decor-no-stars": [
+      55,
+      305,
+      960,
+      1008
+    ],
+    "special-candle": [
+      834.817635,
+      1093.496254,
+      100.25794,
+      71.417978
+    ],
+    "birthday-star-1": [
+      709.809,
+      515.993,
+      25.244,
+      24.492
+    ],
+    "birthday-star-2": [
+      49.01,
+      712.674,
+      26.729,
+      26.719
+    ],
+    "birthday-star-3": [
+      328.179,
+      821.776,
+      29.699,
+      29.688
+    ],
+    "birthday-star-4": [
+      942.202,
+      923.456,
+      34.896,
+      35.625
+    ],
+    "R16-base-clean": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "R16-editorial-panel": [
+      52,
+      1238,
+      977,
+      518
+    ],
+    "R17-video-progress": [
+      145,
+      1228,
+      280,
+      20
+    ],
+    "R17-section-title": [
+      559,
+      504,
+      203,
+      19
+    ],
+    "R17-section-subtitle": [
+      558,
+      531,
+      468,
+      15
+    ],
+    "R17-stars": [
+      52,
+      459,
+      984,
+      938
+    ]
+  },
+  "layerNames": {
+    "R17-head": "BEAUTY_TAG_ART|VOL.13|Beauty Archive",
+    "R17-pretty": "Pretty Goes|Pretty Goes",
+    "R17-viral": "Viral.|Viral.",
+    "R17-reflect": "TITLE_REFLECTION_ART",
+    "R17-number": "MAIN_NUMBER_ART",
+    "R17-film": "FILMSTRIP_ART",
+    "R17-stat": "1M+ LIKES|MILLION_LIKES_LABEL_ART|MILLION_LIKES_BACKGROUND_ART",
+    "R17-hand": "LETTER_RULE_ART|HANDWRITING_ART",
+    "R17-next": "NEXT MEMORY|NEXT_BUTTON_ART",
+    "R03-head": "volume",
+    "R03-title": "title-second|title-first",
+    "R03-reflect": "reflection",
+    "R03-hero": "portrait",
+    "R03-map": "map|date-range",
+    "R03-city1": "card-taipei|node-taipei",
+    "R03-route1": "route-macau",
+    "R03-city2": "card-macau|node-macau",
+    "R03-route2": "route-chongqing",
+    "R03-city3": "card-chongqing|node-chongqing",
+    "R03-route3": "route-manila",
+    "R03-city4": "card-manila|node-manila",
+    "R03-archive": "archive-open|archive-front|archive-photo-right|archive-photo-left|archive-back",
+    "R03-decor": "star-letter|star-upper|flower",
+    "R03-hand": "handwriting",
+    "R03-next": "next-arrow|next-button",
+    "R10-head": "Commercial Archive|HEADER_ART",
+    "R10-title": "BRAND PORTFOLIO|SECTION_TITLE_ART",
+    "R10-detail": "CHINESE_TEXT_ART",
+    "R10-next": "NEXT MEMORY|NEXT_BUTTON_ART",
+    "R13-head": "BIRTHDAY_KICKER_ART|VOL.11|Birthday Memories",
+    "R13-title": "TITLE_ART",
+    "R13-reflect": "TITLE_REFLECTION_ART",
+    "R13-hero": "ADULT_PHOTO_LABEL_ART|ADULT_PORTRAIT_ART|ADULT_PHOTO_FRAME_ART|ADULT_MAT_SHADOW_ART",
+    "R13-pout": "CHILDHOOD_POUT_LABEL_ART|CHILDHOOD_POUT_PHOTO_ART|CHILDHOOD_POUT_FRAME_ART",
+    "R13-adult": "ADULT_BOW_PHOTO_ART|ADULT_BOW_FRAME_ART",
+    "R13-ice": "CHILDHOOD_ICE_PHOTO_ART|CHILDHOOD_ICE_FRAME_ART",
+    "R13-bow": "CHILDHOOD_BOW_PHOTO_ART|CHILDHOOD_BOW_FRAME_ART",
+    "R13-decor": "ENGLISH_MESSAGE_ART|HANDWRITING_ART|GOLDEN_CONFETTI_ART|HEARTS_ART|GOLDEN_STARS_ART|BOWS_ART|RIBBONS_ART|DATE_ART|GOLDEN_NUMBER_ART|GOLDEN_NUMBER_FRAME_ART",
+    "R13-cake": "BIRTHDAY_CAKE_ART",
+    "R13-candle": "NUMBER_CANDLES_ART",
+    "R13-wish": "WISH_BUTTON_ART",
+    "R13-letter": "LETTER_PAPER_ART",
+    "R13-next": "NEXT MEMORY|NEXT_BUTTON_ART",
+    "R14-head": "ARCHIVE_SECTION|PAGE_ID|EDITION",
+    "R14-title": "TITLE_LINE_02|TITLE_LINE_01|TITLE_LINE_02|TITLE_LINE_01",
+    "R14-reflect": "TITLE_REFLECTION_02_CLIP|TITLE_REFLECTION_01_CLIP",
+    "R14-clapbase": "CLAPPER_STATIONARY_BASE",
+    "R14-subtitle": "SUBTITLE_SECOND|SUBTITLE_FIRST",
+    "R14-monitor": "REC|MONITOR_STILL|MONITOR_FORMAT|MONITOR_CAPTION|MONITOR_TIMECODE|MONITOR_HEAD",
+    "R14-film1": "CAMERA_SMILE|CONTACT_01|CONTACT_TITLE",
+    "R14-film2": "AMBER_CHARACTER_DETAIL|CONTACT_02",
+    "R14-night": "NIGHT_STILL_POLAROID",
+    "R14-off": "KEEP_GOING|OFF_CAMERA_POLAROID",
+    "R14-hand": "FOOTER_CREDIT|HANDWRITING_FINAL",
+    "R14-next": "CAPSULE_BUTTON",
+    "R15-head": "ARCHIVE_NAME|PAGE_ID|EDITORIAL_SECTION|DATE",
+    "R15-title": "TITLE_LINE_02|TITLE_LINE_01|TITLE_LINE_02|TITLE_LINE_01",
+    "R15-reflect": "TITLE_REFLECTION_02_CLIP|TITLE_REFLECTION_01_CLIP",
+    "R15-hero": "BLUE_AND_GOLD_PORTRAIT",
+    "R15-cover": "99BHLp.tif|ELLE_COVER__CLICK_TARGET",
+    "R15-article": "wAHGDm|ELLE_ARTICLE__CLICK_TARGET",
+    "R15-asean": "ASEAN_REPORT__CLICK_TARGET",
+    "R15-runway": "RUNWAY_PHOTO_ALBUM_CARD",
+    "R15-detail": "ARCHIVE_HANDWRITING|CHUD_THAI|SUBTITLE_LINE_02|SUBTITLE_LINE_01",
+    "R15-hand": "FOOTER_CREDIT|HANDWRITING_FINAL",
+    "R15-next": "CAPSULE_BUTTON",
+    "R02-head": "volume",
+    "R02-title": "title-paris|title-bonjour",
+    "R02-reflect": "reflection",
+    "R02-hero": "portrait",
+    "R02-date": "show-information|date",
+    "R02-paris": "photo-paris",
+    "R02-close": "photo-close-up",
+    "R02-tweed": "photo-tweed",
+    "R02-archive": "archive-open|archive-front|archive-venue|archive-backstage|archive-back",
+    "R02-decor": "star-right|star-left|flower",
+    "R02-hand": "handwriting",
+    "R12-head": "VOLUME_ART",
+    "R12-title": "DATE_ART|SHOW_LABEL_ART|TITLE_ART",
+    "R12-player": "CONTROL_FULLSCREEN_ART|CONTROL_VOLUME_ART|CONTROL_TOTAL_TIME_ART|CONTROL_CURRENT_TIME_ART|CONTROL_PROGRESS_ART|CONTROL_NEXT_ART|CONTROL_PLAY_PAUSE_ART|CONTROL_PREVIOUS_ART|Training Season / OK Na Ka|VIDEO_STILL_ART|VIDEO_LABEL_ART|VIDEO_PLAYER_ART",
+    "R12-prompt": "SELECTION_PROMPT_ART",
+    "R12-note": "MEMORY_NOTE_ART",
+    "R12-next": "NEXT MEMORY|NEXT_BUTTON_ART",
+    "R16-head": "ARCHIVE_NAME|PAGE_ID|HEADER_HK_DIARIES",
+    "R16-title": "TITLE_LINE_02|TITLE_LINE_01",
+    "R16-detail": "ACTIVITY_DATE|UNTIL_WE_MEET",
+    "R16-live": "VIDEO_NOTE_MONTH|VIDEO_NOTE|LIVE_SESSION|VIDEO_TITLE_EN|VIDEO_TITLE_CANTONESE|REC_TEXT|REC_FLASH_DOT|TOTAL_DURATION|CURRENT_TIME|VIDEO_COVER_ACTUAL_00_01_12|SEASONAL_WIND_PLAYER_OUTER|CONTACT_SHEET_PERFORATIONS",
+    "R16-black": "BLACK_SUIT_PHOTO_CARD",
+    "R16-white": "BLACK_AND_WHITE_PHOTO_CARD",
+    "R16-mic": "MICROPHONE_PHOTO_CARD",
+    "R16-farewell": "WAVING_FAREWELL_PHOTO_CARD",
+    "R16-hero": "HERO_RED_DRESS, with all lyric objects excluded",
+    "R16-hand": "TO_BE_CONTINUED|FOOTER_YEARBOOK|HANDWRITTEN_SIGNOFF",
+    "R16-next": "NEXT_MEMORY_CAPSULE",
+    "R18-head": "VOL.12|Instagram Milestone|EDITION_ART",
+    "R18-title": "TITLE_ART|TITLE_ART",
+    "R18-reflect": "TITLE_REFLECTION_ART",
+    "R18-label": "NUMBER_LABEL_ART",
+    "R18-social": "CURSOR_ART|STARS_ART|HEARTS_ART|SOCIAL_NOTIFICATION_ART|INSTAGRAM_SCREENSHOT_ART|@mmiunatshaa|ACCOUNT_LABEL_ART|INSTAGRAM_ICON_ART|SCREENSHOT_FRAME_ART",
+    "R18-hand": "HANDWRITING_ART|1.5 Million Reasons to Smile",
+    "R18-next": "NEXT MEMORY|NEXT_BUTTON_ART",
+    "R08-head": "EDITORIAL_TEXT_ART|Fashion Archive|VOL.08",
+    "R08-title": "TITLE_ART",
+    "R08-hero": "MAIN_PHOTO_CAPTION_ART|MAIN_PHOTO_ART|MAIN_PHOTO_FRAME_ART|MAIN_PHOTO_SHADOW_ART",
+    "R08-hand": "A Burgeoning Fashion Muse.",
+    "R08-next": "NEXT MEMORY|NEXT_BUTTON_ART",
+    "R04-head": "Adobe Illustrator_ART",
+    "R04-title": "Adobe Illustrator_ART",
+    "R04-reflect": "Adobe Illustrator_ART",
+    "R04-hero": "Adobe Illustrator_ART",
+    "R04-date": "Adobe Illustrator_ART|Adobe Illustrator_ART",
+    "R04-detail": "01 / SCENE DETAIL|",
+    "R04-right1": "Adobe Illustrator_ART",
+    "R04-film": "Adobe Illustrator_ART",
+    "R04-right2": "Adobe Illustrator_ART",
+    "R04-right3": "Adobe Illustrator_ART",
+    "R04-detail2": "Adobe Illustrator_ART|Adobe Illustrator_ART|Adobe Illustrator_ART",
+    "R04-decor": "Adobe Illustrator_ART|Adobe Illustrator_ART|Adobe Illustrator_ART|Adobe Illustrator_ART",
+    "R04-hand": "Adobe Illustrator_ART",
+    "R04-next": "Adobe Illustrator_ART",
+    "R05-head": "04_VOLUME_ART",
+    "R05-title": "02_TITLE_ART",
+    "R05-reflect": "03_REFLECTION_ART",
+    "R05-hero": "07_MAIN_CHARACTER_ART",
+    "R05-date": "06_EVENT_TEXT_ART|05_DATE_ART|17_SPORTS_ELEMENTS_ART",
+    "R05-tv": "12_TV_TEXT_ART|11_TV_CONTROLS_ART|09_TV_SCREEN_MASK_ART|08_TV_BODY_ART",
+    "R05-channel": "VIDEO_PLACEHOLDER_01_TV_ART",
+    "R05-left": "14_PHOTO_02_ART|READY, SET, GO!",
+    "R05-right": "16_PHOTO_04_ART",
+    "R05-cute": "VIDEO_PLACEHOLDER_02_CUTE_ART|29_CUTE_FRAME_ART|SPORTS DAY HIGHLIGHTS",
+    "R05-archive": "20_ARCHIVE_ARROW_ART|30_ARCHIVE_LABEL_ART|18_ARCHIVE_FOLDER_FRONT_ART|19_ARCHIVE_PHOTO_RIGHT_ART|19_ARCHIVE_PHOTO_LEFT_ART|18_ARCHIVE_FOLDER_BACK_ART",
+    "R05-decor": "23_STARS_ART|22_FLOWER_ART|21_CURSOR_ART",
+    "R05-hand": "24_HANDWRITING_ART",
+    "R05-next": "26_NEXT_BUTTON_ART",
+    "R17-video-frame": "@justmenyx_|MAIN_VIDEO_CREATOR_ART|TIKTOK_ICON_ART|MAIN_VIDEO_FRAME_ART",
+    "R17-video-cover": "MAIN_VIDEO_ART",
+    "R17-video-controls": "VIDEO_CONTROLS_ART",
+    "R13-decor-no-stars": "R13-decor without GOLDEN_STARS_ART",
+    "special-candle": "NUMBER_CANDLES_ART",
+    "birthday-star-1": "GOLDEN_STARS_ART child",
+    "birthday-star-2": "GOLDEN_STARS_ART child",
+    "birthday-star-3": "GOLDEN_STARS_ART child",
+    "birthday-star-4": "GOLDEN_STARS_ART child",
+    "R16-editorial-panel": "Native editorial panel and EDITORIAL_INTERTITLE",
+    "R17-video-progress": "VIDEO_CONTROLS_ART progress track and knob",
+    "R17-base": "Native P17 background, excluding Carousel_Mask",
+    "R17-section-title": "Right_Section_Title",
+    "R17-section-subtitle": "Right_Section_Subtitle|MAKEUP_HEADING_ART",
+    "R17-stars": "STARS_ART",
+    "R16-base-clean": "P16 background with editorial panel and all five lyric objects excluded"
+  },
+  "wheelSpots": [
+    [
+      44.00000000000102,
+      750.4999999999998,
+      186.0,
+      261.0
+    ],
+    [
+      57.77264243580203,
+      440.12768772451,
+      271.72197075160693,
+      312.31167719173004
+    ],
+    [
+      196.87418862247898,
+      196.87418978155006,
+      316.07673234946003,
+      316.07673003132004
+    ],
+    [
+      440.12768929726894,
+      57.77264615025001,
+      312.3116740462101,
+      271.72196332271005
+    ],
+    [
+      750.499995934839,
+      43.99999429565992,
+      261.0000081303199,
+      186.00001140868017
+    ],
+    [
+      1009.560633510999,
+      57.77263872134995,
+      312.3116803372602,
+      271.72197818050995
+    ],
+    [
+      1249.049081346209,
+      196.87418746340995,
+      316.07672771316015,
+      316.07673466760025
+    ],
+    [
+      1432.5053942414888,
+      440.12769087002994,
+      271.72195589381,
+      312.3116709006799
+    ],
+    [
+      1531.999988591329,
+      750.4999918696801,
+      186.00002281733987,
+      261.00001626063977
+    ],
+    [
+      1432.5053793836892,
+      1009.5606319382398,
+      271.7219856094198,
+      312.31168348278015
+    ],
+    [
+      1249.049076709919,
+      1249.04908250528,
+      316.0767369857499,
+      316.0767253950198
+    ],
+    [
+      1008.3778173061389,
+      1434.2796316998,
+      312.31166775516,
+      271.72194846491993
+    ],
+    [
+      750.4999878045189,
+      1531.9999828869902,
+      261.0000243909601,
+      186.00003422601958
+    ],
+    [
+      440.12768300621906,
+      1432.5053756692398,
+      312.3116866283099,
+      271.7219930383103
+    ],
+    [
+      196.87419325877,
+      1249.0490755508401,
+      316.07672307687903,
+      316.0767393039
+    ],
+    [
+      57.77265729360204,
+      1009.5606413748098,
+      271.721941036007,
+      312.31166460963004
+    ]
+  ]
+}
