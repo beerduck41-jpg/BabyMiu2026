@@ -1,0 +1,6399 @@
+{
+  "canvas": [
+    1080,
+    1920
+  ],
+  "profile": "native-illustrator",
+  "pages": {
+    "P19": {
+      "text-001": {
+        "sourceObject": "Open_Label",
+        "frame": [
+          71.0002,
+          1453.8267,
+          137.1084,
+          24.1016
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 16.0,
+        "lineHeight": 19.2,
+        "tracking": 64.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-002": {
+        "sourceObject": "Letter_Teaser",
+        "frame": [
+          70.0002,
+          1396.5904,
+          285.5386,
+          35.0996
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 30.0,
+        "lineHeight": 36.0,
+        "tracking": -5.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-003": {
+        "sourceObject": "Envelope_From",
+        "frame": [
+          99.0002,
+          1313.2398,
+          178.0015,
+          23.3203
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-004": {
+        "sourceObject": "Envelope_To",
+        "frame": [
+          97.0002,
+          1264.4878,
+          104.5454,
+          48.9717
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 42.0,
+        "lineHeight": 50.4,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-005": {
+        "sourceObject": "Wax_Monogram",
+        "frame": [
+          292.5002,
+          1224.4146,
+          27.7524,
+          33.9307
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-006": {
+        "sourceObject": "The_Beginning_of_Another",
+        "frame": [
+          67.0002,
+          881.0298,
+          288.9053,
+          25.6084
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 17.0,
+        "lineHeight": 20.4,
+        "tracking": 83.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-007": {
+        "sourceObject": "The_End_of_a_Chapter",
+        "frame": [
+          67.0002,
+          847.0298,
+          242.4551,
+          25.6084
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 17.0,
+        "lineHeight": 20.4,
+        "tracking": 83.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-008": {
+        "sourceObject": "See_You_in_2027",
+        "frame": [
+          67.0002,
+          734.5093,
+          350.7871,
+          57.3301
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 49.0,
+        "lineHeight": 58.8,
+        "tracking": -12.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-009": {
+        "sourceObject": "Year_2027",
+        "frame": [
+          57.0002,
+          499.4771,
+          448.3193,
+          253.8896
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 217.0,
+        "lineHeight": 260.4,
+        "tracking": -55.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-010": {
+        "sourceObject": "End_Mark",
+        "frame": [
+          65.0002,
+          1835.438,
+          225.4648,
+          28.6211
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 19.0,
+        "lineHeight": 22.8,
+        "tracking": 151.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": "Report_Masthead",
+        "frame": [
+          65.0002,
+          96.6421,
+          354.7471,
+          30.127
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 145.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-012": {
+        "sourceObject": "MEMORY_16_Label",
+        "frame": [
+          792.6945,
+          1323.8062,
+          76.3848,
+          45.4736
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 105.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-013": {
+        "sourceObject": "MEMORY_15_Label",
+        "frame": [
+          1009.6945,
+          1540.7945,
+          65.9492,
+          65.9492
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 105.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-014": {
+        "sourceObject": "MEMORY_04_Label",
+        "frame": [
+          1066.718,
+          212.6939,
+          45.4746,
+          76.3848
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 105.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-015": {
+        "sourceObject": "MEMORY_03_Label",
+        "frame": [
+          842.2541,
+          425.6939,
+          65.9492,
+          65.9492
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 105.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-016": {
+        "sourceObject": "MEMORY_02_Label",
+        "frame": [
+          695.1359,
+          722.4029,
+          76.3848,
+          45.4746
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 105.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-017": {
+        "sourceObject": "MEMORY_01_Label",
+        "frame": [
+          684.7004,
+          1046.5093,
+          75.1904,
+          18.0762
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 105.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "letter-page-01": {
+        "sourceObject": "Letter_Body_01",
+        "frame": [
+          68,
+          281,
+          740.0,
+          764.0
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 28.5,
+        "lineHeight": 43,
+        "tracking": 0,
+        "align": "left",
+        "wrap": "pre-wrap",
+        "editable": true
+      },
+      "letter-page-02": {
+        "sourceObject": "Letter_Body_02",
+        "frame": [
+          68,
+          223,
+          740.0,
+          822.0
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 28.5,
+        "lineHeight": 43,
+        "tracking": 0,
+        "align": "left",
+        "wrap": "pre-wrap",
+        "editable": true
+      }
+    },
+    "P18": {
+      "text-001": {
+        "sourceObject": "NEXT MEMORY",
+        "frame": [
+          728.9504,
+          1814.2994,
+          188.0015,
+          24.4834
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 22.4,
+        "lineHeight": 26.88,
+        "tracking": 168.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-002": {
+        "sourceObject": null,
+        "frame": [
+          61.0002,
+          1714.6197,
+          628.7822,
+          36.0371
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 33.0,
+        "lineHeight": 39.6,
+        "tracking": 3.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-003": {
+        "sourceObject": null,
+        "frame": [
+          61.0002,
+          1657.6197,
+          628.7822,
+          36.0371
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 33.0,
+        "lineHeight": 39.6,
+        "tracking": 3.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-004": {
+        "sourceObject": null,
+        "frame": [
+          61.0002,
+          1616.6197,
+          893.5742,
+          36.0371
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 33.0,
+        "lineHeight": 39.6,
+        "tracking": 3.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-005": {
+        "sourceObject": null,
+        "frame": [
+          61.0002,
+          1563.6197,
+          665.6729,
+          36.0371
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 33.0,
+        "lineHeight": 39.6,
+        "tracking": 3.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-006": {
+        "sourceObject": null,
+        "frame": [
+          59.0002,
+          1476.8912,
+          519.7363,
+          73.459
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 63.0,
+        "lineHeight": 75.6,
+        "tracking": -3.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-007": {
+        "sourceObject": "1.5 Million Reasons to Smile",
+        "frame": [
+          64.0002,
+          1442.5005,
+          246.3154,
+          21.8604
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 29.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-008": {
+        "sourceObject": "@mmiunatshaa",
+        "frame": [
+          182.0002,
+          824.0249,
+          149.7979,
+          25.1396
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 23.0,
+        "lineHeight": 27.6,
+        "tracking": 4.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-009": {
+        "sourceObject": null,
+        "frame": [
+          368.0002,
+          733.898,
+          345.3564,
+          36.1523
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 24.0,
+        "lineHeight": 28.8,
+        "tracking": 166.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-010": {
+        "sourceObject": null,
+        "frame": [
+          330.3112,
+          126.9107,
+          695.1431,
+          173.2314
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 148.0617,
+        "lineHeight": 177.6741,
+        "tracking": -23.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": null,
+        "frame": [
+          52.0002,
+          267.7759,
+          730.1455,
+          167.3096
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 143.0,
+        "lineHeight": 171.6,
+        "tracking": -23.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-012": {
+        "sourceObject": null,
+        "frame": [
+          148.0002,
+          374.0523,
+          765.4072,
+          477.665
+        ],
+        "postScriptName": "HelveticaNeue-Bold",
+        "fontSize": 357.0,
+        "lineHeight": 428.4,
+        "tracking": -51.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-013": {
+        "sourceObject": null,
+        "frame": [
+          173.0002,
+          353.0523,
+          765.4072,
+          477.665
+        ],
+        "postScriptName": "HelveticaNeue-Bold",
+        "fontSize": 357.0,
+        "lineHeight": 428.4,
+        "tracking": -51.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-014": {
+        "sourceObject": null,
+        "frame": [
+          52.0002,
+          363.5806,
+          730.1455,
+          167.3096
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 143.0,
+        "lineHeight": 171.6,
+        "tracking": -23.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-015": {
+        "sourceObject": "VOL.12",
+        "frame": [
+          819.9997,
+          47.8501,
+          70.9927,
+          24.0459
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 22.0,
+        "lineHeight": 26.4,
+        "tracking": 55.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-016": {
+        "sourceObject": "Instagram Milestone",
+        "frame": [
+          819.9997,
+          78.5005,
+          180.2979,
+          21.8604
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 27.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-017": {
+        "sourceObject": null,
+        "frame": [
+          54.0002,
+          76.6734,
+          49.0391,
+          27.1143
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 18.0,
+        "lineHeight": 21.6,
+        "tracking": 108.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    },
+    "P17": {
+      "text-001": {
+        "sourceObject": "NEXT MEMORY",
+        "frame": [
+          728.9505,
+          1814.2994,
+          188.001,
+          24.4844
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 22.4,
+        "lineHeight": 26.88,
+        "tracking": 168.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-002": {
+        "sourceObject": null,
+        "frame": [
+          61.0003,
+          1688.1997,
+          842.4297,
+          32.7598
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.0,
+        "lineHeight": 36.0,
+        "tracking": 3.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-003": {
+        "sourceObject": null,
+        "frame": [
+          61.0003,
+          1627.1997,
+          842.4297,
+          32.7598
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.0,
+        "lineHeight": 36.0,
+        "tracking": 3.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-004": {
+        "sourceObject": null,
+        "frame": [
+          61.0003,
+          1572.1997,
+          270.7202,
+          32.7598
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.0,
+        "lineHeight": 36.0,
+        "tracking": 3.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-005": {
+        "sourceObject": null,
+        "frame": [
+          61.0003,
+          1533.1997,
+          665.0381,
+          32.7598
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.0,
+        "lineHeight": 36.0,
+        "tracking": 3.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-006": {
+        "sourceObject": null,
+        "frame": [
+          61.0003,
+          1478.1997,
+          541.5303,
+          32.7598
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.0,
+        "lineHeight": 36.0,
+        "tracking": 3.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-007": {
+        "sourceObject": null,
+        "frame": [
+          60.0003,
+          1374.7437,
+          634.5098,
+          76.9561
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 66.0,
+        "lineHeight": 79.2,
+        "tracking": -3.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-008": {
+        "sourceObject": "1M+ LIKES",
+        "frame": [
+          577.0003,
+          1270.5747,
+          235.3438,
+          53.5586
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 49.0,
+        "lineHeight": 58.8,
+        "tracking": 15.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-009": {
+        "sourceObject": null,
+        "frame": [
+          578.0003,
+          1326.2652,
+          283.9639,
+          24.1016
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 16.0,
+        "lineHeight": 19.2,
+        "tracking": 35.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-010": {
+        "sourceObject": "Right_Section_Subtitle_Text",
+        "frame": [
+          559.0003,
+          528.9996,
+          270.2803,
+          14.7559
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 13.5,
+        "lineHeight": 16.2,
+        "tracking": 84.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": "Right_Section_Title_Text",
+        "frame": [
+          559.0003,
+          500.5494,
+          203.1348,
+          28.418
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 26.0,
+        "lineHeight": 31.2,
+        "tracking": 42.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-012": {
+        "sourceObject": "@justmenyx_",
+        "frame": [
+          111.0003,
+          486.8501,
+          125.3774,
+          24.9922
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 22.0,
+        "lineHeight": 26.4,
+        "tracking": 13.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-013": {
+        "sourceObject": null,
+        "frame": [
+          411.0003,
+          494.6529,
+          50.6025,
+          19.583
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 13.0,
+        "lineHeight": 15.6,
+        "tracking": 57.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-014": {
+        "sourceObject": null,
+        "frame": [
+          137.0003,
+          261.5835,
+          407.3711,
+          215.2793
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 184.0,
+        "lineHeight": 220.8,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-015": {
+        "sourceObject": null,
+        "frame": [
+          54.0003,
+          128.5435,
+          693.0615,
+          168.4795
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 144.0,
+        "lineHeight": 172.8,
+        "tracking": -28.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-016": {
+        "sourceObject": null,
+        "frame": [
+          545.0003,
+          335.4439,
+          446.6875,
+          144.5039
+        ],
+        "postScriptName": "HelveticaNeue-Bold",
+        "fontSize": 108.0,
+        "lineHeight": 129.6,
+        "tracking": -39.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-017": {
+        "sourceObject": null,
+        "frame": [
+          137.0003,
+          382.1372,
+          407.3711,
+          215.2793
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 184.0,
+        "lineHeight": 220.8,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-018": {
+        "sourceObject": null,
+        "frame": [
+          54.0003,
+          226.9771,
+          693.0615,
+          168.4795
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 144.0,
+        "lineHeight": 172.8,
+        "tracking": -28.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-019": {
+        "sourceObject": null,
+        "frame": [
+          53.0003,
+          75.4693,
+          235.1465,
+          25.6084
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 17.0,
+        "lineHeight": 20.4,
+        "tracking": 30.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-020": {
+        "sourceObject": "VOL.13",
+        "frame": [
+          831.9998,
+          47.8501,
+          70.9927,
+          24.0459
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 22.0,
+        "lineHeight": 26.4,
+        "tracking": 55.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-021": {
+        "sourceObject": "Beauty Archive",
+        "frame": [
+          831.9998,
+          80.4996,
+          131.5181,
+          21.8604
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 26.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    },
+    "P16": {
+      "text-001": {
+        "sourceObject": null,
+        "frame": [
+          975.5521,
+          932.642,
+          27.4824,
+          120.2334
+        ],
+        "postScriptName": "STSongti-TC-Bold",
+        "fontSize": 27.4818,
+        "lineHeight": 32.9782,
+        "tracking": 125.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-002": {
+        "sourceObject": "CHINESE_TITLE",
+        "frame": [
+          572.8749,
+          927.5697,
+          76.373,
+          82.3672
+        ],
+        "postScriptName": "STSongti-TC-Bold",
+        "fontSize": 76.3727,
+        "lineHeight": 91.6472,
+        "tracking": 125.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-003": {
+        "sourceObject": "CHINESE_TITLE",
+        "frame": [
+          550.3168,
+          761.7016,
+          152.3193,
+          164.2744
+        ],
+        "postScriptName": "STSongti-TC-Bold",
+        "fontSize": 152.3192,
+        "lineHeight": 182.7831,
+        "tracking": 125.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-004": {
+        "sourceObject": "CHINESE_TITLE",
+        "frame": [
+          735.4476,
+          864.0102,
+          269.9141,
+          66.5371
+        ],
+        "postScriptName": "STSongti-TC-Bold",
+        "fontSize": 61.6947,
+        "lineHeight": 74.0337,
+        "tracking": 125.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-005": {
+        "sourceObject": "CHINESE_TITLE",
+        "frame": [
+          566.8207,
+          1026.0268,
+          248.2109,
+          82.3672
+        ],
+        "postScriptName": "STSongti-TC-Bold",
+        "fontSize": 76.3727,
+        "lineHeight": 91.6472,
+        "tracking": 125.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-006": {
+        "sourceObject": "NEXT_MEMORY",
+        "frame": [
+          755.4066,
+          1825.5854,
+          180.6841,
+          24.0459
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 22.0,
+        "lineHeight": 26.4,
+        "tracking": 150.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-007": {
+        "sourceObject": "TO_BE_CONTINUED",
+        "frame": [
+          55.0023,
+          1887.1186,
+          134.2988,
+          18.0762
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 106.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-008": {
+        "sourceObject": "FOOTER_YEARBOOK",
+        "frame": [
+          55.0023,
+          1863.5268,
+          272.2559,
+          21.0889
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 73.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-009": {
+        "sourceObject": "HANDWRITTEN_SIGNOFF",
+        "frame": [
+          56.0023,
+          1789.8813,
+          534.5605,
+          50.1377
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 43.0,
+        "lineHeight": 51.6,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-010": {
+        "sourceObject": "WAVING_FAREWELL_CAPTION",
+        "frame": [
+          719.1674,
+          1667.2982,
+          203.291,
+          54.5332
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 20.8694,
+        "lineHeight": 25.0432,
+        "tracking": 45.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": "BODY_07",
+        "frame": [
+          72.0023,
+          1693.4564,
+          420.0,
+          32.7598
+        ],
+        "postScriptName": "PingFangTC-Light",
+        "fontSize": 30.0,
+        "lineHeight": 36.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-012": {
+        "sourceObject": "BODY_06",
+        "frame": [
+          72.0023,
+          1623.4975,
+          516.0,
+          46.9121
+        ],
+        "postScriptName": "STSongti-TC-Bold",
+        "fontSize": 43.0,
+        "lineHeight": 50.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-013": {
+        "sourceObject": "BODY_03",
+        "frame": [
+          72.0023,
+          1467.7641,
+          630.0,
+          32.7598
+        ],
+        "postScriptName": "PingFangTC-Medium",
+        "fontSize": 30.0,
+        "lineHeight": 38.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-014": {
+        "sourceObject": "BODY_05",
+        "frame": [
+          72.0023,
+          1557.4838,
+          532.0,
+          30.5762
+        ],
+        "postScriptName": "PingFangTC-Light",
+        "fontSize": 28.0,
+        "lineHeight": 36.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-015": {
+        "sourceObject": "BODY_04",
+        "frame": [
+          72.0023,
+          1513.4838,
+          504.0,
+          30.5762
+        ],
+        "postScriptName": "PingFangTC-Light",
+        "fontSize": 28.0,
+        "lineHeight": 36.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-016": {
+        "sourceObject": "BODY_02",
+        "frame": [
+          72.0023,
+          1356.4838,
+          588.0,
+          102.5762
+        ],
+        "postScriptName": "PingFangTC-Light",
+        "fontSize": 28.0,
+        "lineHeight": 36.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-017": {
+        "sourceObject": "BODY_01",
+        "frame": [
+          72.0023,
+          1313.4838,
+          476.0,
+          30.5762
+        ],
+        "postScriptName": "PingFangTC-Light",
+        "fontSize": 28.0,
+        "lineHeight": 36.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-018": {
+        "sourceObject": "EDITORIAL_INTERTITLE",
+        "frame": [
+          72.0023,
+          1278.2504,
+          203.3086,
+          21.0889
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 96.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-019": {
+        "sourceObject": "VIDEO_NOTE_MONTH",
+        "frame": [
+          429.1781,
+          1210.2777,
+          145.0664,
+          23.9707
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 15.9128,
+        "lineHeight": 19.0953,
+        "tracking": 55.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-020": {
+        "sourceObject": "VIDEO_NOTE",
+        "frame": [
+          61.6659,
+          1208.5648,
+          175.6289,
+          27.3945
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 18.186,
+        "lineHeight": 21.8232,
+        "tracking": 95.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-021": {
+        "sourceObject": "LIVE_SESSION",
+        "frame": [
+          323.8431,
+          576.0131,
+          101.1982,
+          18.0762
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 112.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-022": {
+        "sourceObject": "VIDEO_TITLE_EN",
+        "frame": [
+          237.3263,
+          558.2563,
+          188.3362,
+          22.5947
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 15.0,
+        "lineHeight": 18.0,
+        "tracking": 64.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-023": {
+        "sourceObject": "VIDEO_TITLE_CANTONESE",
+        "frame": [
+          70.3407,
+          557.0824,
+          164.4243,
+          20.4912
+        ],
+        "postScriptName": "STSongti-TC-Bold",
+        "fontSize": 19.0,
+        "lineHeight": 22.8,
+        "tracking": 52.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-024": {
+        "sourceObject": "REC_TEXT",
+        "frame": [
+          480.1849,
+          556.6303,
+          33.3506,
+          26.2979
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 17.4581,
+        "lineHeight": 20.9497,
+        "tracking": 55.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-025": {
+        "sourceObject": "TOTAL_DURATION",
+        "frame": [
+          157.5485,
+          861.4535,
+          39.7861,
+          19.583
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 13.0,
+        "lineHeight": 15.6,
+        "tracking": 15.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-026": {
+        "sourceObject": "CURRENT_TIME",
+        "frame": [
+          110.5485,
+          861.4535,
+          39.7861,
+          19.583
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 13.0,
+        "lineHeight": 15.6,
+        "tracking": 15.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-027": {
+        "sourceObject": "MICROPHONE_CAPTION",
+        "frame": [
+          410.1,
+          1141.5063,
+          69.9053,
+          21.3125
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 45.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-028": {
+        "sourceObject": "BLACK_AND_WHITE_CAPTION",
+        "frame": [
+          236.1061,
+          1141.3979,
+          100.8438,
+          21.5654
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 45.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-029": {
+        "sourceObject": "BLACK_SUIT_CAPTION",
+        "frame": [
+          69.0839,
+          1142.7621,
+          100.7148,
+          21.9053
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 45.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-030": {
+        "sourceObject": "HERO_CAPTION",
+        "frame": [
+          546.7025,
+          1173.3783,
+          159.7744,
+          16.5693
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 11.0,
+        "lineHeight": 13.2,
+        "tracking": 95.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-031": {
+        "sourceObject": "ACTIVITY_DATE",
+        "frame": [
+          214.3148,
+          503.8969,
+          273.7778,
+          38.0215
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 25.241,
+        "lineHeight": 30.2892,
+        "tracking": 83.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-032": {
+        "sourceObject": "UNTIL_WE_MEET",
+        "frame": [
+          54.9794,
+          454.1381,
+          235.0889,
+          40.8105
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 35.0,
+        "lineHeight": 42.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-033": {
+        "sourceObject": "TITLE_LINE_02",
+        "frame": [
+          127.0023,
+          262.1176,
+          773.5352,
+          180.1797
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 154.0,
+        "lineHeight": 184.8,
+        "tracking": -25.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-034": {
+        "sourceObject": "TITLE_LINE_01",
+        "frame": [
+          52.0023,
+          123.8148,
+          675.1123,
+          176.6689
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 151.0,
+        "lineHeight": 181.2,
+        "tracking": -22.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-035": {
+        "sourceObject": "ARCHIVE_NAME",
+        "frame": [
+          826.0023,
+          92.3344,
+          168.2808,
+          18.582
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 17.0,
+        "lineHeight": 20.4,
+        "tracking": 105.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-036": {
+        "sourceObject": "PAGE_ID",
+        "frame": [
+          826.0023,
+          56.476,
+          58.1509,
+          26.2324
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 24.0,
+        "lineHeight": 28.8,
+        "tracking": 95.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-037": {
+        "sourceObject": "HEADER_HK_DIARIES",
+        "frame": [
+          55.0023,
+          89.2377,
+          227.1177,
+          27.1143
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 18.0,
+        "lineHeight": 21.6,
+        "tracking": 151.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    },
+    "P15": {
+      "text-001": {
+        "sourceObject": "NEXT_MEMORY",
+        "frame": [
+          748.8452,
+          1825.2729,
+          180.6846,
+          24.0459
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 22.0,
+        "lineHeight": 26.4,
+        "tracking": 150.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-002": {
+        "sourceObject": "FOOTER_CREDIT",
+        "frame": [
+          55.9995,
+          1886.4179,
+          267.1602,
+          21.0889
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 60.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-003": {
+        "sourceObject": "HANDWRITING_FINAL",
+        "frame": [
+          57.9995,
+          1814.7724,
+          471.6963,
+          50.1377
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 43.0,
+        "lineHeight": 51.6,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-004": {
+        "sourceObject": "LETTER_PARA_05",
+        "frame": [
+          87.9995,
+          1660.7607,
+          810.0,
+          69.7598
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.0,
+        "lineHeight": 37.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-005": {
+        "sourceObject": "LETTER_PARA_04",
+        "frame": [
+          87.9995,
+          1575.7607,
+          810.0,
+          69.7598
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.0,
+        "lineHeight": 37.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-006": {
+        "sourceObject": "LETTER_PARA_03",
+        "frame": [
+          87.9995,
+          1492.7607,
+          810.0,
+          69.7598
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.0,
+        "lineHeight": 37.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-007": {
+        "sourceObject": "LETTER_PARA_02",
+        "frame": [
+          87.9995,
+          1374.7607,
+          790.6777,
+          106.7598
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.0,
+        "lineHeight": 37.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-008": {
+        "sourceObject": "LETTER_PARA_01",
+        "frame": [
+          87.9995,
+          1318.7607,
+          480.0,
+          32.7598
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.0,
+        "lineHeight": 37.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-009": {
+        "sourceObject": "ARCHIVE_HANDWRITING",
+        "frame": [
+          634.9995,
+          1260.9325,
+          179.3496,
+          38.4775
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 33.0,
+        "lineHeight": 39.6,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-010": {
+        "sourceObject": "PINK_RUNWAY_LABEL",
+        "frame": [
+          89.2299,
+          1202.9394,
+          140.875,
+          30.4336
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 50.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": "ASEAN_SOURCE_LABEL",
+        "frame": [
+          798.8794,
+          942.2773,
+          154.9053,
+          21.5771
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 45.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-012": {
+        "sourceObject": "ELLE_ARTICLE_LABEL",
+        "frame": [
+          555.2231,
+          957.1361,
+          165.5371,
+          25.2529
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 57.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-013": {
+        "sourceObject": "ELLE_COVER_INDEX",
+        "frame": [
+          870.3061,
+          466.8144,
+          94.46,
+          21.0176
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 57.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-014": {
+        "sourceObject": "ELLE_COVER_LABEL",
+        "frame": [
+          583.3266,
+          455.6166,
+          150.8477,
+          28.8057
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 16.0,
+        "lineHeight": 19.2,
+        "tracking": 132.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-015": {
+        "sourceObject": "CHUD_THAI",
+        "frame": [
+          429.101,
+          1220.5526,
+          92.3008,
+          21.0889
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 149.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-016": {
+        "sourceObject": "SUBTITLE_LINE_02",
+        "frame": [
+          760.8803,
+          397.4726,
+          257.2285,
+          26.2324
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 24.0,
+        "lineHeight": 28.8,
+        "tracking": 14.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-017": {
+        "sourceObject": "SUBTITLE_LINE_01",
+        "frame": [
+          470.8803,
+          391.5907,
+          262.7676,
+          35.0996
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 30.0,
+        "lineHeight": 36.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-018": {
+        "sourceObject": "TITLE_LINE_02",
+        "frame": [
+          82.9995,
+          255.9023,
+          815.4941,
+          166.1396
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 142.0,
+        "lineHeight": 170.4,
+        "tracking": -23.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-019": {
+        "sourceObject": "TITLE_LINE_01",
+        "frame": [
+          50.9995,
+          120.8114,
+          585.418,
+          176.6689
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 151.0,
+        "lineHeight": 181.2,
+        "tracking": -25.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-020": {
+        "sourceObject": "TITLE_LINE_02",
+        "frame": [
+          82.9995,
+          375.9941,
+          815.4941,
+          166.1396
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 142.0,
+        "lineHeight": 170.4,
+        "tracking": -23.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-021": {
+        "sourceObject": "TITLE_LINE_01",
+        "frame": [
+          50.9995,
+          252.995,
+          585.418,
+          176.6689
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 151.0,
+        "lineHeight": 181.2,
+        "tracking": -25.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-022": {
+        "sourceObject": "ARCHIVE_NAME",
+        "frame": [
+          838.9809,
+          92.8202,
+          200.3564,
+          21.8604
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 46.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-023": {
+        "sourceObject": "PAGE_ID",
+        "frame": [
+          838.9995,
+          59.4726,
+          57.2402,
+          26.2324
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 24.0,
+        "lineHeight": 28.8,
+        "tracking": 95.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-024": {
+        "sourceObject": "EDITORIAL_SECTION",
+        "frame": [
+          53.9995,
+          95.2343,
+          212.1426,
+          27.1143
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 18.0,
+        "lineHeight": 21.6,
+        "tracking": 99.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-025": {
+        "sourceObject": "DATE",
+        "frame": [
+          53.9995,
+          65.2343,
+          170.0156,
+          27.1143
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 18.0,
+        "lineHeight": 21.6,
+        "tracking": 137.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    },
+    "P14": {
+      "text-001": {
+        "sourceObject": "NEXT_MEMORY",
+        "frame": [
+          751.8032,
+          1825.6689,
+          180.6836,
+          24.0459
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 22.0,
+        "lineHeight": 26.4,
+        "tracking": 150.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-002": {
+        "sourceObject": "FOOTER_CREDIT",
+        "frame": [
+          56.0141,
+          1889.4316,
+          267.1602,
+          21.0889
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 60.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-003": {
+        "sourceObject": "HANDWRITING_FINAL",
+        "frame": [
+          56.0141,
+          1803.0634,
+          429.0166,
+          55.9678
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 48.0,
+        "lineHeight": 57.6,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-004": {
+        "sourceObject": "LETTER_WISH_BOX_OFFICE",
+        "frame": [
+          88.0141,
+          1666.2758,
+          603.3125,
+          73.1045
+        ],
+        "postScriptName": "PingFangSC-Medium",
+        "fontSize": 29.4,
+        "lineHeight": 41.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-005": {
+        "sourceObject": "LETTER_PARA_05",
+        "frame": [
+          88.0141,
+          1611.8085,
+          496.0,
+          33.8516
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 31.0,
+        "lineHeight": 42.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-006": {
+        "sourceObject": "LETTER_PARA_04",
+        "frame": [
+          88.0141,
+          1559.8085,
+          651.0,
+          33.8516
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 31.0,
+        "lineHeight": 42.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-007": {
+        "sourceObject": "LETTER_PARA_03",
+        "frame": [
+          88.0141,
+          1508.914,
+          868.0,
+          75.8516
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 31.0,
+        "lineHeight": 42.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-008": {
+        "sourceObject": "LETTER_PARA_02",
+        "frame": [
+          88.0141,
+          1375.914,
+          837.0,
+          117.8516
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 31.0,
+        "lineHeight": 42.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-009": {
+        "sourceObject": "LETTER_PARA_01",
+        "frame": [
+          88.0141,
+          1299.914,
+          620.0,
+          33.8516
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 31.0,
+        "lineHeight": 42.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-010": {
+        "sourceObject": "KEEP_GOING",
+        "frame": [
+          780.9565,
+          1104.8105,
+          231.2139,
+          33.8135
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": "OFF_CAMERA_CAPTION",
+        "frame": [
+          464.4858,
+          1190.9657,
+          141.7061,
+          26.2422
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 75.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-012": {
+        "sourceObject": "NIGHT_CAPTION",
+        "frame": [
+          79.519,
+          1195.4252,
+          154.0703,
+          27.4912
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 90.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-013": {
+        "sourceObject": "CONTACT_02",
+        "frame": [
+          818.0141,
+          976.4316,
+          128.3838,
+          21.0889
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 58.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-014": {
+        "sourceObject": "CONTACT_01",
+        "frame": [
+          818.0141,
+          754.4316,
+          102.4951,
+          21.0889
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 72.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-015": {
+        "sourceObject": "CONTACT_TITLE",
+        "frame": [
+          820.0141,
+          487.7636,
+          117.4482,
+          21.0889
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 108.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-016": {
+        "sourceObject": "REC",
+        "frame": [
+          705.0141,
+          560.4316,
+          26.6045,
+          21.0889
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 50.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-017": {
+        "sourceObject": "MONITOR_FORMAT",
+        "frame": [
+          657.7768,
+          987.3232,
+          89.0537,
+          21.0889
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 40.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-018": {
+        "sourceObject": "MONITOR_CAPTION",
+        "frame": [
+          73.0141,
+          985.9394,
+          217.585,
+          23.8564
+        ],
+        "postScriptName": "AdobeSongStd-Light",
+        "fontSize": 15.0,
+        "lineHeight": 18.0,
+        "tracking": 128.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-019": {
+        "sourceObject": "MONITOR_TIMECODE",
+        "frame": [
+          640.0141,
+          487.0107,
+          106.8164,
+          22.5947
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 15.0,
+        "lineHeight": 18.0,
+        "tracking": 52.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-020": {
+        "sourceObject": "MONITOR_HEAD",
+        "frame": [
+          73.0141,
+          486.2572,
+          190.875,
+          24.1016
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 16.0,
+        "lineHeight": 19.2,
+        "tracking": 108.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-021": {
+        "sourceObject": "TAKE_ONE",
+        "frame": [
+          895.7807,
+          369.6054,
+          88.7529,
+          25.6084
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 17.0,
+        "lineHeight": 20.4,
+        "tracking": 60.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-022": {
+        "sourceObject": "SUBTITLE_SECOND",
+        "frame": [
+          374.0141,
+          429.4862,
+          340.0498,
+          26.2324
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 24.0,
+        "lineHeight": 28.8,
+        "tracking": 15.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-023": {
+        "sourceObject": "SUBTITLE_FIRST",
+        "frame": [
+          59.0141,
+          421.9071,
+          267.4941,
+          38.6104
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 33.0,
+        "lineHeight": 39.6,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-024": {
+        "sourceObject": "TITLE_LINE_02",
+        "frame": [
+          95.0141,
+          275.3329,
+          755.0,
+          177.3096
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 151.5472,
+        "lineHeight": 181.8567,
+        "tracking": -24.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-025": {
+        "sourceObject": "TITLE_LINE_01",
+        "frame": [
+          53.0141,
+          127.4306,
+          594.3965,
+          183.6904
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 157.0,
+        "lineHeight": 188.4,
+        "tracking": -23.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-026": {
+        "sourceObject": "TITLE_LINE_02",
+        "frame": [
+          95.0141,
+          402.0126,
+          755.0,
+          177.3096
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 151.5472,
+        "lineHeight": 181.8567,
+        "tracking": -24.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-027": {
+        "sourceObject": "TITLE_LINE_01",
+        "frame": [
+          53.0141,
+          266.0126,
+          594.3965,
+          183.6904
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 157.0,
+        "lineHeight": 188.4,
+        "tracking": -23.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-028": {
+        "sourceObject": "ARCHIVE_SECTION",
+        "frame": [
+          826.0141,
+          95.6708,
+          117.9316,
+          20.7676
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 19.0,
+        "lineHeight": 22.8,
+        "tracking": 29.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-029": {
+        "sourceObject": "PAGE_ID",
+        "frame": [
+          826.0141,
+          61.4862,
+          82.2471,
+          26.2324
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 24.0,
+        "lineHeight": 28.8,
+        "tracking": 95.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-030": {
+        "sourceObject": "EDITION",
+        "frame": [
+          53.0141,
+          94.4521,
+          181.2842,
+          28.6201
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 19.0,
+        "lineHeight": 22.8,
+        "tracking": 145.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    },
+    "P13": {
+      "text-001": {
+        "sourceObject": "NEXT MEMORY",
+        "frame": [
+          729.003,
+          1814.3365,
+          188.0015,
+          24.4834
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 22.4,
+        "lineHeight": 26.88,
+        "tracking": 168.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-002": {
+        "sourceObject": null,
+        "frame": [
+          80.0533,
+          1682.0967,
+          669.5518,
+          31.668
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": 4.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-003": {
+        "sourceObject": null,
+        "frame": [
+          80.0533,
+          1621.0967,
+          523.9722,
+          31.668
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": 4.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-004": {
+        "sourceObject": null,
+        "frame": [
+          80.0533,
+          1572.8745,
+          378.3921,
+          31.668
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": 4.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-005": {
+        "sourceObject": null,
+        "frame": [
+          80.0533,
+          1527.5342,
+          669.5518,
+          31.668
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": 4.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-006": {
+        "sourceObject": null,
+        "frame": [
+          80.0533,
+          1486.0967,
+          902.4795,
+          31.668
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": 4.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-007": {
+        "sourceObject": null,
+        "frame": [
+          80.0533,
+          1425.0967,
+          924.3994,
+          31.668
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": 4.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-008": {
+        "sourceObject": null,
+        "frame": [
+          80.0533,
+          1364.0967,
+          675.4658,
+          31.668
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": 4.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-009": {
+        "sourceObject": null,
+        "frame": [
+          788.8511,
+          1269.2647,
+          177.0723,
+          22.5947
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 15.0,
+        "lineHeight": 18.0,
+        "tracking": 21.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-010": {
+        "sourceObject": null,
+        "frame": [
+          54.0533,
+          1240.3487,
+          572.6797,
+          79.2881
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 68.0,
+        "lineHeight": 81.6,
+        "tracking": -2.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": null,
+        "frame": [
+          596.0528,
+          483.9649,
+          307.853,
+          48.9717
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 42.0,
+        "lineHeight": 50.4,
+        "tracking": -4.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-012": {
+        "sourceObject": null,
+        "frame": [
+          112.5533,
+          878.5147,
+          128.7451,
+          44.4004
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 23.2423,
+        "lineHeight": 27.8907,
+        "tracking": 5.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-013": {
+        "sourceObject": null,
+        "frame": [
+          403.0533,
+          1201.3433,
+          200.4375,
+          38.4775
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 33.0,
+        "lineHeight": 39.6,
+        "tracking": 9.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-014": {
+        "sourceObject": null,
+        "frame": [
+          268.0533,
+          519.5069,
+          117.6582,
+          25.6084
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 17.0,
+        "lineHeight": 20.4,
+        "tracking": 32.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-015": {
+        "sourceObject": null,
+        "frame": [
+          78.0533,
+          519.5069,
+          117.6582,
+          25.6084
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 17.0,
+        "lineHeight": 20.4,
+        "tracking": 32.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-016": {
+        "sourceObject": null,
+        "frame": [
+          861.6001,
+          445.8023,
+          70.0098,
+          30.127
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 125.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-017": {
+        "sourceObject": null,
+        "frame": [
+          822.6001,
+          317.5474,
+          143.127,
+          148.5889
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 127.0,
+        "lineHeight": 152.4,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-018": {
+        "sourceObject": null,
+        "frame": [
+          103.0533,
+          263.9141,
+          642.1465,
+          207.0898
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 177.0,
+        "lineHeight": 212.4,
+        "tracking": -28.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-019": {
+        "sourceObject": null,
+        "frame": [
+          54.0533,
+          132.0762,
+          835.5146,
+          162.6289
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 139.0,
+        "lineHeight": 166.8,
+        "tracking": -30.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-020": {
+        "sourceObject": null,
+        "frame": [
+          103.0533,
+          381.0699,
+          642.1465,
+          207.0898
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 177.0,
+        "lineHeight": 212.4,
+        "tracking": -28.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-021": {
+        "sourceObject": null,
+        "frame": [
+          54.0533,
+          227.3687,
+          835.5146,
+          162.6289
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 139.0,
+        "lineHeight": 166.8,
+        "tracking": -30.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-022": {
+        "sourceObject": null,
+        "frame": [
+          52.6963,
+          73.5064,
+          314.293,
+          25.6084
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 17.0,
+        "lineHeight": 20.4,
+        "tracking": 38.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-023": {
+        "sourceObject": "VOL.11",
+        "frame": [
+          833.0528,
+          50.8872,
+          70.9927,
+          24.0459
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 22.0,
+        "lineHeight": 26.4,
+        "tracking": 55.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-024": {
+        "sourceObject": "Birthday Memories",
+        "frame": [
+          833.0528,
+          83.3618,
+          158.7427,
+          20.7676
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 19.0,
+        "lineHeight": 22.8,
+        "tracking": 29.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    },
+    "P12": {
+      "text-001": {
+        "sourceObject": "NEXT MEMORY",
+        "frame": [
+          729.0,
+          1814.3352,
+          188.001,
+          24.4834
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 22.4,
+        "lineHeight": 26.88,
+        "tracking": 168.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-002": {
+        "sourceObject": null,
+        "frame": [
+          56.0508,
+          1657.2361,
+          470.0381,
+          58.2998
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 50.0,
+        "lineHeight": 60.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-003": {
+        "sourceObject": "Gangnam Style",
+        "frame": [
+          852.0498,
+          1501.5979,
+          118.9287,
+          19.1279
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 17.5,
+        "lineHeight": 21.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-004": {
+        "sourceObject": null,
+        "frame": [
+          858.0493,
+          1475.4851,
+          54.2241,
+          18.0762
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 53.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-005": {
+        "sourceObject": "Poo Chai Nai Fun",
+        "frame": [
+          655.0498,
+          1501.5979,
+          130.5835,
+          19.1279
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 17.5,
+        "lineHeight": 21.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-006": {
+        "sourceObject": null,
+        "frame": [
+          661.0493,
+          1475.4851,
+          54.2241,
+          18.0762
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 53.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-007": {
+        "sourceObject": "CHANEL",
+        "frame": [
+          458.0498,
+          1501.5979,
+          64.3115,
+          19.1279
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 17.5,
+        "lineHeight": 21.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-008": {
+        "sourceObject": null,
+        "frame": [
+          464.0493,
+          1475.4851,
+          54.2241,
+          18.0762
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 53.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-009": {
+        "sourceObject": "Kreng Jai",
+        "frame": [
+          261.0508,
+          1501.5979,
+          71.6797,
+          19.1279
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 17.5,
+        "lineHeight": 21.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-010": {
+        "sourceObject": null,
+        "frame": [
+          267.0508,
+          1475.4851,
+          54.2236,
+          18.0762
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 53.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": "Training Season",
+        "frame": [
+          64.0508,
+          1501.5979,
+          124.2139,
+          19.1279
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 17.5,
+        "lineHeight": 21.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-012": {
+        "sourceObject": "/ OK Na Ka",
+        "frame": [
+          64.0508,
+          1524.5979,
+          81.0244,
+          19.1279
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 17.5,
+        "lineHeight": 21.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-013": {
+        "sourceObject": null,
+        "frame": [
+          70.0508,
+          1475.4851,
+          54.2241,
+          18.0762
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 53.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-014": {
+        "sourceObject": null,
+        "frame": [
+          54.0508,
+          1220.9138,
+          253.668,
+          28.6201
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 19.0,
+        "lineHeight": 22.8,
+        "tracking": 71.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-015": {
+        "sourceObject": null,
+        "frame": [
+          799.0493,
+          1068.0974,
+          45.0073,
+          22.5947
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 15.0,
+        "lineHeight": 18.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-016": {
+        "sourceObject": null,
+        "frame": [
+          270.0508,
+          1068.0974,
+          45.0068,
+          22.5947
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 15.0,
+        "lineHeight": 18.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-017": {
+        "sourceObject": "Training Season / OK Na Ka",
+        "frame": [
+          82.0508,
+          991.2356,
+          287.5176,
+          26.2324
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 24.0,
+        "lineHeight": 28.8,
+        "tracking": 2.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-018": {
+        "sourceObject": null,
+        "frame": [
+          922.0489,
+          388.6892,
+          50.7725,
+          19.583
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 13.0,
+        "lineHeight": 15.6,
+        "tracking": 61.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-019": {
+        "sourceObject": null,
+        "frame": [
+          104.0508,
+          387.0974,
+          70.0303,
+          22.5947
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 15.0,
+        "lineHeight": 18.0,
+        "tracking": 78.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-020": {
+        "sourceObject": null,
+        "frame": [
+          860.0493,
+          291.7097,
+          126.1992,
+          27.1143
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 18.0,
+        "lineHeight": 21.6,
+        "tracking": 41.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-021": {
+        "sourceObject": null,
+        "frame": [
+          61.0508,
+          290.1179,
+          320.8848,
+          30.127
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 70.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-022": {
+        "sourceObject": null,
+        "frame": [
+          57.0508,
+          172.1258,
+          790.0986,
+          105.2998
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 90.0,
+        "lineHeight": 108.0,
+        "tracking": -35.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-023": {
+        "sourceObject": null,
+        "frame": [
+          876.6709,
+          76.7097,
+          128.3779,
+          27.1143
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 18.0,
+        "lineHeight": 21.6,
+        "tracking": 51.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-024": {
+        "sourceObject": null,
+        "frame": [
+          59.0508,
+          76.7097,
+          230.1816,
+          27.1143
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 18.0,
+        "lineHeight": 21.6,
+        "tracking": 77.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    },
+    "P11": {
+      "text-001": {
+        "sourceObject": "NEXT MEMORY",
+        "frame": [
+          729.57,
+          1814.9736,
+          188.0015,
+          24.4834
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 22.4,
+        "lineHeight": 26.88,
+        "tracking": 168.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-002": {
+        "sourceObject": null,
+        "frame": [
+          62.6198,
+          1683.1543,
+          655.8076,
+          34.9434
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 32.0,
+        "lineHeight": 38.4,
+        "tracking": 26.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-003": {
+        "sourceObject": null,
+        "frame": [
+          62.6198,
+          1610.1543,
+          622.9756,
+          34.9434
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 32.0,
+        "lineHeight": 38.4,
+        "tracking": 26.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-004": {
+        "sourceObject": null,
+        "frame": [
+          62.6198,
+          1565.1543,
+          590.1445,
+          34.9434
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 32.0,
+        "lineHeight": 38.4,
+        "tracking": 26.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-005": {
+        "sourceObject": null,
+        "frame": [
+          62.6198,
+          1520.1543,
+          852.7998,
+          34.9434
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 32.0,
+        "lineHeight": 38.4,
+        "tracking": 26.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-006": {
+        "sourceObject": null,
+        "frame": [
+          62.6198,
+          1452.1543,
+          622.9756,
+          34.9434
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 32.0,
+        "lineHeight": 38.4,
+        "tracking": 26.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-007": {
+        "sourceObject": null,
+        "frame": [
+          647.6198,
+          1368.5898,
+          374.791,
+          57.1338
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 49.0,
+        "lineHeight": 58.8,
+        "tracking": -4.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-008": {
+        "sourceObject": null,
+        "frame": [
+          768.2497,
+          1203.1474,
+          198.8418,
+          29.4043
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 19.52,
+        "lineHeight": 23.424,
+        "tracking": 39.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-009": {
+        "sourceObject": null,
+        "frame": [
+          403.6198,
+          1310.3271,
+          127.3535,
+          19.583
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 13.0,
+        "lineHeight": 15.6,
+        "tracking": 12.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-010": {
+        "sourceObject": null,
+        "frame": [
+          101.0046,
+          1232.4956,
+          126.7812,
+          34.0664
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 42.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": null,
+        "frame": [
+          723.7077,
+          913.2358,
+          144.6611,
+          35.9463
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 42.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-012": {
+        "sourceObject": null,
+        "frame": [
+          94.7399,
+          845.4111,
+          144.7451,
+          38.3887
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 42.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-013": {
+        "sourceObject": null,
+        "frame": [
+          57.6198,
+          454.5722,
+          378.4375,
+          36.1523
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 24.0,
+        "lineHeight": 28.8,
+        "tracking": 58.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-014": {
+        "sourceObject": null,
+        "frame": [
+          888.3469,
+          351.1084,
+          117.6582,
+          25.6084
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 17.0,
+        "lineHeight": 20.4,
+        "tracking": 32.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-015": {
+        "sourceObject": null,
+        "frame": [
+          209.6198,
+          294.9345,
+          643.8301,
+          188.3701
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 161.0,
+        "lineHeight": 193.2,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-016": {
+        "sourceObject": null,
+        "frame": [
+          54.6198,
+          121.0351,
+          700.1572,
+          189.54
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 162.0,
+        "lineHeight": 194.4,
+        "tracking": -32.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-017": {
+        "sourceObject": null,
+        "frame": [
+          209.6198,
+          401.042,
+          643.8301,
+          188.3701
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 161.0,
+        "lineHeight": 193.2,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-018": {
+        "sourceObject": null,
+        "frame": [
+          54.6198,
+          230.7715,
+          700.1572,
+          189.54
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 162.0,
+        "lineHeight": 194.4,
+        "tracking": -32.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-019": {
+        "sourceObject": "VOL.10 / 01",
+        "frame": [
+          814.6198,
+          50.3491,
+          109.7222,
+          22.9531
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 21.0,
+        "lineHeight": 25.2,
+        "tracking": 48.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-020": {
+        "sourceObject": "Performance Archive",
+        "frame": [
+          814.6198,
+          80.999,
+          173.2217,
+          20.7676
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 19.0,
+        "lineHeight": 22.8,
+        "tracking": 24.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    },
+    "P10": {
+      "text-001": {
+        "sourceObject": "Commercial Archive",
+        "frame": [
+          861.0005,
+          103.7519,
+          166.4199,
+          20.7676
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 19.0,
+        "lineHeight": 22.8,
+        "tracking": 24.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-002": {
+        "sourceObject": "Vaseline",
+        "frame": [
+          1053.6001,
+          1058.1001,
+          106.8359,
+          31.6982
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": -9.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-003": {
+        "sourceObject": "Body Care Presenter",
+        "frame": [
+          1054.6011,
+          1098.5244,
+          170.498,
+          21.8604
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 9.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-004": {
+        "sourceObject": "NEXT MEMORY",
+        "frame": [
+          728.9497,
+          1814.3003,
+          188.001,
+          24.4834
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 22.4,
+        "lineHeight": 26.88,
+        "tracking": 168.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-005": {
+        "sourceObject": null,
+        "frame": [
+          61.0005,
+          1615.4805,
+          793.7598,
+          34.9434
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 32.0,
+        "lineHeight": 38.4,
+        "tracking": 35.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-006": {
+        "sourceObject": "Head & Shoulders",
+        "frame": [
+          712.9995,
+          1058.0752,
+          225.6182,
+          31.6982
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": -9.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-007": {
+        "sourceObject": "Presenter",
+        "frame": [
+          714.0005,
+          1098.5,
+          80.1387,
+          21.8604
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 9.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-008": {
+        "sourceObject": "House of Black Magic",
+        "frame": [
+          386.9995,
+          1058.0752,
+          268.1309,
+          31.6982
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": -9.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-009": {
+        "sourceObject": "Presenter",
+        "frame": [
+          388.0005,
+          1098.5,
+          80.1387,
+          21.8604
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 9.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-010": {
+        "sourceObject": "Xiaomi",
+        "frame": [
+          60.9995,
+          1058.0752,
+          89.2607,
+          31.6982
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": -9.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": "Friends of Xiaomi",
+        "frame": [
+          62.0005,
+          1098.5,
+          147.0586,
+          21.8604
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 9.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-012": {
+        "sourceObject": "BRAND PORTFOLIO",
+        "frame": [
+          60.9995,
+          492.0005,
+          372.7539,
+          43.7207
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 40.0,
+        "lineHeight": 48.0,
+        "tracking": 48.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-013": {
+        "sourceObject": null,
+        "frame": [
+          63.0005,
+          547.082,
+          54.127,
+          30.127
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 102.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-014": {
+        "sourceObject": null,
+        "frame": [
+          862.0005,
+          74.4228,
+          109.7217,
+          22.9531
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 21.0,
+        "lineHeight": 25.2,
+        "tracking": 48.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-015": {
+        "sourceObject": null,
+        "frame": [
+          61.0005,
+          77.6738,
+          222.2773,
+          27.1143
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 18.0,
+        "lineHeight": 21.6,
+        "tracking": 91.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    },
+    "P09": {
+      "text-001": {
+        "sourceObject": "NEXT MEMORY",
+        "frame": [
+          728.9494,
+          1814.3003,
+          188.002,
+          24.4834
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 22.4,
+        "lineHeight": 26.88,
+        "tracking": 168.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-002": {
+        "sourceObject": null,
+        "frame": [
+          437.717,
+          1735.085,
+          83.0845,
+          24.1016
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 16.0,
+        "lineHeight": 19.2,
+        "tracking": 56.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-003": {
+        "sourceObject": null,
+        "frame": [
+          142.6135,
+          1651.5791,
+          394.1733,
+          25.5762
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 23.0,
+        "lineHeight": 27.6,
+        "tracking": 28.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-004": {
+        "sourceObject": null,
+        "frame": [
+          89.6135,
+          1580.4932,
+          169.5107,
+          27.1143
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 18.0,
+        "lineHeight": 21.6,
+        "tracking": 77.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-005": {
+        "sourceObject": null,
+        "frame": [
+          61.0002,
+          1442.5508,
+          419.5718,
+          31.668
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": 36.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-006": {
+        "sourceObject": null,
+        "frame": [
+          61.0002,
+          1483.7725,
+          610.9131,
+          32.8564
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": 36.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-007": {
+        "sourceObject": null,
+        "frame": [
+          617.236,
+          1527.2319,
+          338.0161,
+          87.4502
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 75.0,
+        "lineHeight": 90.0,
+        "tracking": -6.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-008": {
+        "sourceObject": null,
+        "frame": [
+          692.3078,
+          1273.3462,
+          259.4414,
+          92.6816
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": 137.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-009": {
+        "sourceObject": null,
+        "frame": [
+          734.8947,
+          490.8603,
+          197.0078,
+          21.4541
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 72.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-010": {
+        "sourceObject": null,
+        "frame": [
+          49.4397,
+          1293.0815,
+          263.0039,
+          19.5254
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.7413,
+        "lineHeight": 15.2895,
+        "tracking": 91.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": "PURRÁ",
+        "frame": [
+          699.9992,
+          353.5254,
+          142.5,
+          47.0
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 43.0,
+        "lineHeight": 51.6,
+        "tracking": 50.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-012": {
+        "sourceObject": null,
+        "frame": [
+          704.0002,
+          408.2656,
+          174.9834,
+          24.1016
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 16.0,
+        "lineHeight": 19.2,
+        "tracking": 88.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-013": {
+        "sourceObject": "VOL.09 / 01",
+        "frame": [
+          834.0002,
+          56.6753,
+          109.7217,
+          22.9531
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 21.0,
+        "lineHeight": 25.2,
+        "tracking": 48.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-014": {
+        "sourceObject": "Commercial Archive",
+        "frame": [
+          834.0002,
+          86.3252,
+          166.4199,
+          20.7676
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 19.0,
+        "lineHeight": 22.8,
+        "tracking": 24.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-015": {
+        "sourceObject": null,
+        "frame": [
+          140.0002,
+          245.917,
+          396.2397,
+          253.8896
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 217.0,
+        "lineHeight": 260.4,
+        "tracking": -23.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-016": {
+        "sourceObject": null,
+        "frame": [
+          53.0002,
+          133.332,
+          910.6611,
+          154.4395
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 132.0,
+        "lineHeight": 158.4,
+        "tracking": -25.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-017": {
+        "sourceObject": null,
+        "frame": [
+          140.0002,
+          387.1934,
+          396.2397,
+          253.8896
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 217.0,
+        "lineHeight": 260.4,
+        "tracking": -23.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-018": {
+        "sourceObject": null,
+        "frame": [
+          53.0002,
+          222.2285,
+          910.6611,
+          154.4395
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 132.0,
+        "lineHeight": 158.4,
+        "tracking": -25.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    },
+    "P08": {
+      "text-001": {
+        "sourceObject": null,
+        "frame": [
+          59.8726,
+          1702.6717,
+          490.0229,
+          37.8813
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 34.69,
+        "lineHeight": 41.628,
+        "tracking": 41.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-002": {
+        "sourceObject": "NEXT MEMORY",
+        "frame": [
+          728.9497,
+          1814.3001,
+          188.0015,
+          24.4834
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 22.4,
+        "lineHeight": 26.88,
+        "tracking": 168.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-003": {
+        "sourceObject": null,
+        "frame": [
+          674.3955,
+          1465.2015,
+          78.4082,
+          30.4927
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 92.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-004": {
+        "sourceObject": null,
+        "frame": [
+          166.0391,
+          1520.6482,
+          151.3672,
+          42.6514
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 16.0,
+        "lineHeight": 19.2,
+        "tracking": 71.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-005": {
+        "sourceObject": null,
+        "frame": [
+          47.0,
+          253.9271,
+          530.7192,
+          265.5889
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 227.0,
+        "lineHeight": 272.4,
+        "tracking": -7.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-006": {
+        "sourceObject": null,
+        "frame": [
+          45.0,
+          167.4231,
+          630.2451,
+          143.9092
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 123.0,
+        "lineHeight": 147.6,
+        "tracking": -17.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-007": {
+        "sourceObject": null,
+        "frame": [
+          474.0,
+          80.7215,
+          144.2988,
+          25.6084
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 17.0,
+        "lineHeight": 20.4,
+        "tracking": 117.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-008": {
+        "sourceObject": "Fashion Archive",
+        "frame": [
+          56.0,
+          81.0599,
+          126.0449,
+          18.5176
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 16.9417,
+        "lineHeight": 29.0,
+        "tracking": 58.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-009": {
+        "sourceObject": "VOL.08",
+        "frame": [
+          56.0,
+          52.0838,
+          54.9238,
+          18.5176
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 16.9417,
+        "lineHeight": 29.0,
+        "tracking": 58.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-010": {
+        "sourceObject": null,
+        "frame": [
+          989.9068,
+          1522.2562,
+          18.0439,
+          20.7979
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 13.0,
+        "lineHeight": 15.6,
+        "tracking": 76.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": null,
+        "frame": [
+          628.7017,
+          1494.4622,
+          123.4766,
+          28.9111
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 13.0,
+        "lineHeight": 15.6,
+        "tracking": 76.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-012": {
+        "sourceObject": null,
+        "frame": [
+          896.1294,
+          985.8421,
+          113.0923,
+          23.6328
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 10.0,
+        "lineHeight": 12.0,
+        "tracking": 25.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-013": {
+        "sourceObject": null,
+        "frame": [
+          1030.5679,
+          993.8182,
+          18.0439,
+          20.7979
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 13.0,
+        "lineHeight": 15.6,
+        "tracking": 76.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-014": {
+        "sourceObject": null,
+        "frame": [
+          669.6348,
+          966.0457,
+          158.2817,
+          31.5889
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 13.0,
+        "lineHeight": 15.6,
+        "tracking": 76.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-015": {
+        "sourceObject": null,
+        "frame": [
+          1071.229,
+          465.3802,
+          18.0439,
+          20.7979
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 13.0,
+        "lineHeight": 15.6,
+        "tracking": 76.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-016": {
+        "sourceObject": null,
+        "frame": [
+          710.2959,
+          437.6082,
+          131.9678,
+          29.5645
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 13.0,
+        "lineHeight": 15.6,
+        "tracking": 76.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    },
+    "P07": {
+      "text-001": {
+        "sourceObject": "NEXT MEMORY",
+        "frame": [
+          750.0628,
+          1731.4998,
+          188.0015,
+          24.4834
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 22.4,
+        "lineHeight": 26.88,
+        "tracking": 168.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-002": {
+        "sourceObject": "今夜，巴黎因你而闪耀。",
+        "frame": [
+          64.0003,
+          1571.223,
+          970.4497,
+          105.8735
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 44.6725,
+        "lineHeight": 53.607,
+        "tracking": -2.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-003": {
+        "sourceObject": "0:00",
+        "frame": [
+          682.4993,
+          1458.5194,
+          55.7373,
+          34.9775
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 23.22,
+        "lineHeight": 27.864,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-004": {
+        "sourceObject": "Lana Del Rey",
+        "frame": [
+          211.0003,
+          1409.6688,
+          142.3613,
+          29.1611
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 26.68,
+        "lineHeight": 32.016,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-005": {
+        "sourceObject": "Young and Beautiful",
+        "frame": [
+          211.0003,
+          1368.2567,
+          310.0176,
+          37.5342
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 34.34,
+        "lineHeight": 41.208,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-006": {
+        "sourceObject": "PARIS / 2026",
+        "frame": [
+          898.3348,
+          1851.4696,
+          138.876,
+          25.6084
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 17.0,
+        "lineHeight": 20.4,
+        "tracking": 88.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-007": {
+        "sourceObject": "MIU IN PARIS",
+        "frame": [
+          33.5252,
+          1849.8778,
+          155.8984,
+          28.6201
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 19.0,
+        "lineHeight": 22.8,
+        "tracking": 89.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-008": {
+        "sourceObject": "VOL.07 / 02",
+        "frame": [
+          904.0047,
+          35.4706,
+          127.5352,
+          25.6084
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 17.0,
+        "lineHeight": 20.4,
+        "tracking": 88.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-009": {
+        "sourceObject": "THE BEAUTY EDIT",
+        "frame": [
+          33.0003,
+          33.0829,
+          206.6294,
+          30.127
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 95.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    },
+    "P06": {
+      "text-001": {
+        "sourceObject": "05 OCT 2026",
+        "frame": [
+          768.6101,
+          639.709,
+          246.6133,
+          48.5244
+        ],
+        "postScriptName": "JCHEadA",
+        "fontSize": 49.0,
+        "lineHeight": 58.8,
+        "tracking": 28.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-002": {
+        "sourceObject": "PARIS FASHION WEEK",
+        "frame": [
+          44.1911,
+          92.5564,
+          182.0999,
+          22.262
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.7789,
+        "lineHeight": 17.7346,
+        "tracking": 89.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-003": {
+        "sourceObject": "SPRING-SUMMER 2027 SHOW",
+        "frame": [
+          44.1911,
+          66.2688,
+          240.8818,
+          23.4338
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 15.5567,
+        "lineHeight": 18.668,
+        "tracking": 75.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-004": {
+        "sourceObject": "CHANEL",
+        "frame": [
+          24.9865,
+          118.689,
+          378.9355,
+          107.5815
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 98.4262,
+        "lineHeight": 118.1115,
+        "tracking": 35.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-005": {
+        "sourceObject": "CHANEL",
+        "frame": [
+          32.9865,
+          120.6885,
+          378.9355,
+          107.5815
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 98.4262,
+        "lineHeight": 118.1115,
+        "tracking": 35.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-006": {
+        "sourceObject": "Beauty Archive",
+        "frame": [
+          858.0007,
+          236.3682,
+          118.624,
+          18.5176
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 16.9417,
+        "lineHeight": 29.0,
+        "tracking": 58.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-007": {
+        "sourceObject": "VOL.07",
+        "frame": [
+          858.0007,
+          208.3682,
+          54.9238,
+          18.5176
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 16.9417,
+        "lineHeight": 29.0,
+        "tracking": 58.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-008": {
+        "sourceObject": "in Paris.",
+        "frame": [
+          524.2902,
+          345.085,
+          494.1938,
+          167.4517
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 143.1216,
+        "lineHeight": 171.7459,
+        "tracking": -2.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-009": {
+        "sourceObject": "Shining",
+        "frame": [
+          375.7233,
+          199.0322,
+          576.9497,
+          196.5742
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 168.0123,
+        "lineHeight": 201.6147,
+        "tracking": -8.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-010": {
+        "sourceObject": "in Paris.",
+        "frame": [
+          531.2902,
+          350.085,
+          494.1938,
+          167.4517
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 143.1216,
+        "lineHeight": 171.7459,
+        "tracking": -2.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": "Shining",
+        "frame": [
+          382.7233,
+          204.0322,
+          576.9497,
+          196.5742
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 168.0123,
+        "lineHeight": 201.6147,
+        "tracking": -8.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-012": {
+        "sourceObject": null,
+        "frame": [
+          690.1701,
+          201.4321,
+          376.0791,
+          64.1299
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 55.0,
+        "lineHeight": 66.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    },
+    "P01": {
+      "text-001": {
+        "sourceObject": null,
+        "frame": [
+          152.3227,
+          901.0885,
+          79.1094,
+          52.4189
+        ],
+        "postScriptName": "JCHEadA",
+        "fontSize": 46.3551,
+        "lineHeight": 55.6261,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-002": {
+        "sourceObject": null,
+        "frame": [
+          109.1515,
+          625.158,
+          80.2649,
+          54.5625
+        ],
+        "postScriptName": "JCHEadA",
+        "fontSize": 46.3551,
+        "lineHeight": 55.6261,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-003": {
+        "sourceObject": null,
+        "frame": [
+          727.9928,
+          1813.6944,
+          197.1016,
+          25.0215
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 22.8925,
+        "lineHeight": 27.471,
+        "tracking": 167.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-004": {
+        "sourceObject": null,
+        "frame": [
+          880.4333,
+          160.817,
+          172.7354,
+          76.5176
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 16.9417,
+        "lineHeight": 29.0,
+        "tracking": 58.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-005": {
+        "sourceObject": null,
+        "frame": [
+          701.0885,
+          1272.5011,
+          326.8994,
+          199.2168
+        ],
+        "postScriptName": "JCHEadA",
+        "fontSize": 201.1687,
+        "lineHeight": 241.4024,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-006": {
+        "sourceObject": null,
+        "frame": [
+          79.5185,
+          334.3287,
+          997.2644,
+          175.6167
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 150.1,
+        "lineHeight": 101.0673,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-007": {
+        "sourceObject": null,
+        "frame": [
+          82.4184,
+          241.0123,
+          997.2649,
+          175.6167
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 150.1,
+        "lineHeight": 101.0673,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-008": {
+        "sourceObject": null,
+        "frame": [
+          32.3683,
+          47.877,
+          383.5938,
+          199.646
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 170.6378,
+        "lineHeight": 114.8961,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-009": {
+        "sourceObject": null,
+        "frame": [
+          43.9938,
+          1533.7828,
+          490.085,
+          290.2666
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 158.3268,
+        "lineHeight": 106.0381,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-010": {
+        "sourceObject": null,
+        "frame": [
+          431.861,
+          -63.018,
+          412.6025,
+          314.542
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 170.6378,
+        "lineHeight": 114.8961,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": null,
+        "frame": [
+          31.2843,
+          166.6593,
+          383.5938,
+          199.646
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 170.6378,
+        "lineHeight": 114.8961,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-012": {
+        "sourceObject": null,
+        "frame": [
+          430.777,
+          162.6583,
+          412.6025,
+          314.542
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 170.6378,
+        "lineHeight": 114.8961,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    },
+    "P05": {
+      "text-001": {
+        "sourceObject": "NEXT MEMORY",
+        "frame": [
+          728.95,
+          1814.3001,
+          188.001,
+          24.4834
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 22.4,
+        "lineHeight": 26.88,
+        "tracking": 168.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-002": {
+        "sourceObject": "活力满满。",
+        "frame": [
+          67.9998,
+          1716.6605,
+          716.6162,
+          32.3232
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 29.6,
+        "lineHeight": 35.52,
+        "tracking": 55.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-003": {
+        "sourceObject": "在赛场上认真奔跑的样子，不经意间流露出来的可爱模样，",
+        "frame": [
+          67.9998,
+          1630.6605,
+          872.7559,
+          67.8428
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 29.6,
+        "lineHeight": 35.52,
+        "tracking": 55.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-004": {
+        "sourceObject": "喜欢你开心大笑的脸。运动会上活力满满的小猪，",
+        "frame": [
+          67.9998,
+          1587.6605,
+          310.6523,
+          32.3232
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 29.6,
+        "lineHeight": 35.52,
+        "tracking": 55.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-005": {
+        "sourceObject": "Run, Little Piggy, Run!",
+        "frame": [
+          551.1131,
+          1494.0018,
+          393.8936,
+          65.2959
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 56.0,
+        "lineHeight": 67.2,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-006": {
+        "sourceObject": "SPORTS ARCHIVE",
+        "frame": [
+          94.8279,
+          1444.8387,
+          274.8594,
+          31.6982
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": 137.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-007": {
+        "sourceObject": "03 / LITTLE MOMENTS",
+        "frame": [
+          531.4793,
+          1237.4163,
+          177.7646,
+          42.4429
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 67.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-008": {
+        "sourceObject": "04 / GAME DAY LOOK",
+        "frame": [
+          832.24,
+          1227.9466,
+          168.5068,
+          46.9941
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 67.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-009": {
+        "sourceObject": "02 / GAME TIME",
+        "frame": [
+          55.8064,
+          1036.6346,
+          131.4854,
+          38.9492
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 67.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-010": {
+        "sourceObject": "MIU IN MOTION",
+        "frame": [
+          886.0545,
+          1164.4842,
+          92.6016,
+          16.1172
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 10.7,
+        "lineHeight": 12.84,
+        "tracking": 69.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": "CHANNEL 03",
+        "frame": [
+          892.5154,
+          869.4491,
+          79.6797,
+          18.0762
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.0,
+        "lineHeight": 14.4,
+        "tracking": 71.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-012": {
+        "sourceObject": "SPORTS DAY SPECIAL",
+        "frame": [
+          591.9148,
+          829.7674,
+          144.2314,
+          17.4736
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 11.6,
+        "lineHeight": 13.92,
+        "tracking": 96.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-013": {
+        "sourceObject": "MIU TV",
+        "frame": [
+          450.9451,
+          825.3397,
+          75.2012,
+          20.7676
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 19.0,
+        "lineHeight": 22.8,
+        "tracking": 154.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-014": {
+        "sourceObject": "SPORTS DAY HIGHLIGHTS",
+        "frame": [
+          550.9998,
+          1447.8573,
+          205.2686,
+          21.0889
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 103.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-015": {
+        "sourceObject": "READY, SET, GO!",
+        "frame": [
+          67.9998,
+          958.8778,
+          193.9043,
+          28.6201
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 19.0,
+        "lineHeight": 22.8,
+        "tracking": 86.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-016": {
+        "sourceObject": "LITTLE MIU ON THE FIELD",
+        "frame": [
+          684.9998,
+          726.0614,
+          221.2236,
+          22.5947
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 15.0,
+        "lineHeight": 18.0,
+        "tracking": 43.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-017": {
+        "sourceObject": "CH3 GIRLS CUP 2026",
+        "frame": [
+          682.9998,
+          683.8895,
+          282.1758,
+          32.791
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 30.0,
+        "lineHeight": 36.0,
+        "tracking": 16.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-018": {
+        "sourceObject": "01 AUG 2026",
+        "frame": [
+          683.9998,
+          616.6678,
+          251.0645,
+          48.5244
+        ],
+        "postScriptName": "JCHEadA",
+        "fontSize": 49.0,
+        "lineHeight": 58.8,
+        "tracking": 28.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-019": {
+        "sourceObject": "GAME DAY",
+        "frame": [
+          686.9998,
+          592.0614,
+          84.1924,
+          22.5947
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 15.0,
+        "lineHeight": 18.0,
+        "tracking": 116.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-020": {
+        "sourceObject": "Sports Archive",
+        "frame": [
+          849.6004,
+          217.8211,
+          115.0205,
+          18.5156
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 16.94,
+        "lineHeight": 20.328,
+        "tracking": 58.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-021": {
+        "sourceObject": "VOL.05",
+        "frame": [
+          849.6004,
+          186.8211,
+          54.918,
+          18.5156
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 16.94,
+        "lineHeight": 20.328,
+        "tracking": 58.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-022": {
+        "sourceObject": "Little Miu.",
+        "frame": [
+          249.9998,
+          253.0789,
+          734.7891,
+          209.4287
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 179.0,
+        "lineHeight": 214.8,
+        "tracking": -29.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-023": {
+        "sourceObject": "Sporty",
+        "frame": [
+          64.9998,
+          25.4217,
+          643.3496,
+          259.7393
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 222.0,
+        "lineHeight": 266.4,
+        "tracking": -30.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-024": {
+        "sourceObject": "Little Miu.",
+        "frame": [
+          249.9998,
+          371.492,
+          734.7891,
+          209.4287
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 179.0,
+        "lineHeight": 214.8,
+        "tracking": -29.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-025": {
+        "sourceObject": "Sporty",
+        "frame": [
+          64.9998,
+          169.8387,
+          643.3496,
+          259.7393
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 222.0,
+        "lineHeight": 266.4,
+        "tracking": -30.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    },
+    "P04": {
+      "text-001": {
+        "sourceObject": "01 / SCENE DETAIL",
+        "frame": [
+          64.9542,
+          888.4749,
+          164.1104,
+          43.5342
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 89.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-002": {
+        "sourceObject": "NEXT MEMORY",
+        "frame": [
+          728.9503,
+          1814.3021,
+          188.002,
+          24.4834
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 22.4,
+        "lineHeight": 26.88,
+        "tracking": 168.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-003": {
+        "sourceObject": "恭喜小猪又交出了一份漂亮的演员答卷。",
+        "frame": [
+          68.0011,
+          1716.224,
+          571.1104,
+          32.7598
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.0,
+        "lineHeight": 36.0,
+        "tracking": 61.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-004": {
+        "sourceObject": "恭喜小猪又交出了一份漂亮的演员答卷。",
+        "frame": [
+          68.0011,
+          1670.4515,
+          951.1777,
+          32.7598
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.0,
+        "lineHeight": 36.0,
+        "tracking": 61.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-005": {
+        "sourceObject": "明明是和自己性格天差地别的角色，你却很好地成为了Parn。",
+        "frame": [
+          68.0011,
+          1592.8158,
+          991.3184,
+          68.7598
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.0,
+        "lineHeight": 36.0,
+        "tracking": 61.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-006": {
+        "sourceObject": "A Different Girl, A New Story.",
+        "frame": [
+          68.0011,
+          1503.4847,
+          479.0303,
+          59.4668
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 51.0,
+        "lineHeight": 61.2,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-007": {
+        "sourceObject": "BEHIND THE SCENES",
+        "frame": [
+          560.0368,
+          1428.5365,
+          326.5083,
+          31.6982
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": 137.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-008": {
+        "sourceObject": "NECKLACE SCENE",
+        "frame": [
+          513.2843,
+          1091.5218,
+          136.917,
+          32.8262
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 98.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-009": {
+        "sourceObject": "02 / EP.03",
+        "frame": [
+          91.9455,
+          1131.4808,
+          98.9619,
+          29.5059
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 107.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-010": {
+        "sourceObject": "03 / BLESSING CEREMONY",
+        "frame": [
+          843.0929,
+          903.6158,
+          153.1895,
+          34.4111
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 10.5951,
+        "lineHeight": 12.7141,
+        "tracking": 89.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": "MIU NATSHA AS PARN",
+        "frame": [
+          66.6012,
+          840.2679,
+          193.8999,
+          24.1016
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 16.0,
+        "lineHeight": 19.2,
+        "tracking": 76.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-012": {
+        "sourceObject": "PLS LOVE",
+        "frame": [
+          64.0011,
+          774.9671,
+          241.0625,
+          60.1162
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 55.0,
+        "lineHeight": 66.0,
+        "tracking": 28.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-013": {
+        "sourceObject": "THE MAKING OF",
+        "frame": [
+          67.0011,
+          745.099,
+          161.6694,
+          20.7676
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 19.0,
+        "lineHeight": 22.8,
+        "tracking": 110.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-014": {
+        "sourceObject": "BLESSING CEREMONY",
+        "frame": [
+          68.0011,
+          675.87,
+          183.3755,
+          24.8555
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 16.5,
+        "lineHeight": 19.8,
+        "tracking": 57.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-015": {
+        "sourceObject": "09 SEP 2026",
+        "frame": [
+          67.0011,
+          633.7118,
+          198.1812,
+          39.6113
+        ],
+        "postScriptName": "JCHEadA",
+        "fontSize": 40.0,
+        "lineHeight": 48.0,
+        "tracking": 31.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-016": {
+        "sourceObject": "FILMING BEGINS",
+        "frame": [
+          68.0011,
+          583.87,
+          153.2085,
+          24.8555
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 16.5,
+        "lineHeight": 19.8,
+        "tracking": 68.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-017": {
+        "sourceObject": "06.2026",
+        "frame": [
+          67.0011,
+          532.7118,
+          112.479,
+          39.6113
+        ],
+        "postScriptName": "JCHEadA",
+        "fontSize": 40.0,
+        "lineHeight": 48.0,
+        "tracking": 31.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-018": {
+        "sourceObject": "JUN — SEP 2026",
+        "frame": [
+          67.0011,
+          480.203,
+          251.0469,
+          39.6895
+        ],
+        "postScriptName": "JCHEadA",
+        "fontSize": 35.0,
+        "lineHeight": 42.0,
+        "tracking": 35.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-019": {
+        "sourceObject": "Behind the Scenes",
+        "frame": [
+          858.6007,
+          217.8241,
+          145.4785,
+          18.5156
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 16.94,
+        "lineHeight": 20.328,
+        "tracking": 58.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-020": {
+        "sourceObject": "VOL.04",
+        "frame": [
+          858.6007,
+          186.8245,
+          54.9189,
+          18.5156
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 16.94,
+        "lineHeight": 20.328,
+        "tracking": 58.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-021": {
+        "sourceObject": "Begins.",
+        "frame": [
+          365.0011,
+          203.6258,
+          668.627,
+          262.0801
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 224.0,
+        "lineHeight": 268.8,
+        "tracking": -32.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-022": {
+        "sourceObject": "A New Story",
+        "frame": [
+          60.0011,
+          91.6478,
+          788.209,
+          169.6504
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 145.0,
+        "lineHeight": 174.0,
+        "tracking": -37.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-023": {
+        "sourceObject": "Begins.",
+        "frame": [
+          365.0011,
+          352.2977,
+          668.627,
+          262.0801
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 224.0,
+        "lineHeight": 268.8,
+        "tracking": -32.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-024": {
+        "sourceObject": "A New Story",
+        "frame": [
+          60.0011,
+          187.7078,
+          788.209,
+          169.6504
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 145.0,
+        "lineHeight": 174.0,
+        "tracking": -37.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    },
+    "P03": {
+      "text-001": {
+        "sourceObject": null,
+        "frame": [
+          69.0012,
+          1703.7713,
+          782.5078,
+          33.3066
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.5,
+        "lineHeight": 36.6,
+        "tracking": 72.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-002": {
+        "sourceObject": null,
+        "frame": [
+          69.0012,
+          1641.7713,
+          324.7642,
+          33.3066
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.5,
+        "lineHeight": 36.6,
+        "tracking": 72.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-003": {
+        "sourceObject": null,
+        "frame": [
+          69.0012,
+          1590.7713,
+          847.9004,
+          33.3066
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.5,
+        "lineHeight": 36.6,
+        "tracking": 72.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-004": {
+        "sourceObject": null,
+        "frame": [
+          69.0012,
+          1533.7713,
+          553.6357,
+          33.3066
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.5,
+        "lineHeight": 36.6,
+        "tracking": 72.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-005": {
+        "sourceObject": null,
+        "frame": [
+          547.9968,
+          1456.9061,
+          379.1094,
+          65.2959
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 56.0,
+        "lineHeight": 67.2,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-006": {
+        "sourceObject": null,
+        "frame": [
+          106.6706,
+          1419.6771,
+          174.082,
+          22.5947
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 15.0,
+        "lineHeight": 18.0,
+        "tracking": 186.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-007": {
+        "sourceObject": null,
+        "frame": [
+          104.6706,
+          1379.3421,
+          237.9131,
+          31.6982
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 29.0,
+        "lineHeight": 34.8,
+        "tracking": 137.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-008": {
+        "sourceObject": null,
+        "frame": [
+          597.7273,
+          1336.1834,
+          106.3906,
+          32.6826
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 55.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-009": {
+        "sourceObject": null,
+        "frame": [
+          517.7878,
+          1346.5662,
+          53.5146,
+          30.9492
+        ],
+        "postScriptName": "JCHEadA",
+        "fontSize": 26.0,
+        "lineHeight": 31.2,
+        "tracking": 38.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-010": {
+        "sourceObject": null,
+        "frame": [
+          501.5564,
+          1183.9207,
+          40.0957,
+          24.9561
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 107.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": null,
+        "frame": [
+          859.1902,
+          1199.6659,
+          151.5254,
+          39.9756
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 55.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-012": {
+        "sourceObject": null,
+        "frame": [
+          779.7507,
+          1186.3436,
+          53.8594,
+          31.7842
+        ],
+        "postScriptName": "JCHEadA",
+        "fontSize": 26.0,
+        "lineHeight": 31.2,
+        "tracking": 38.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-013": {
+        "sourceObject": null,
+        "frame": [
+          802.8581,
+          1010.9803,
+          40.3862,
+          25.5752
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 107.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-014": {
+        "sourceObject": null,
+        "frame": [
+          593.0476,
+          1074.1278,
+          100.2119,
+          33.6743
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 55.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-015": {
+        "sourceObject": null,
+        "frame": [
+          513.2058,
+          1086.054,
+          53.8594,
+          31.7837
+        ],
+        "postScriptName": "JCHEadA",
+        "fontSize": 26.0,
+        "lineHeight": 31.2,
+        "tracking": 38.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-016": {
+        "sourceObject": null,
+        "frame": [
+          493.9924,
+          922.9491,
+          40.3857,
+          25.5747
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 107.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-017": {
+        "sourceObject": null,
+        "frame": [
+          829.0432,
+          965.7181,
+          89.313,
+          32.3369
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 20.0,
+        "lineHeight": 24.0,
+        "tracking": 55.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-018": {
+        "sourceObject": null,
+        "frame": [
+          749.6037,
+          952.3958,
+          53.8594,
+          31.7842
+        ],
+        "postScriptName": "JCHEadA",
+        "fontSize": 26.0,
+        "lineHeight": 31.2,
+        "tracking": 38.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-019": {
+        "sourceObject": null,
+        "frame": [
+          771.0046,
+          790.9276,
+          40.3862,
+          25.5752
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 107.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-020": {
+        "sourceObject": null,
+        "frame": [
+          881.0974,
+          744.0843,
+          18.9932,
+          22.5947
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 15.0,
+        "lineHeight": 18.0,
+        "tracking": 66.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-021": {
+        "sourceObject": null,
+        "frame": [
+          663.197,
+          545.1146,
+          18.9932,
+          22.5947
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 15.0,
+        "lineHeight": 18.0,
+        "tracking": 66.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-022": {
+        "sourceObject": null,
+        "frame": [
+          768.7468,
+          643.1346,
+          18.9932,
+          22.5947
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 15.0,
+        "lineHeight": 18.0,
+        "tracking": 66.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-023": {
+        "sourceObject": null,
+        "frame": [
+          889.8576,
+          605.2342,
+          18.9932,
+          22.5947
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 15.0,
+        "lineHeight": 18.0,
+        "tracking": 66.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-024": {
+        "sourceObject": null,
+        "frame": [
+          561.9968,
+          528.9369,
+          264.4883,
+          19.6748
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 18.0,
+        "lineHeight": 21.6,
+        "tracking": 125.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-025": {
+        "sourceObject": null,
+        "frame": [
+          559.9968,
+          479.6829,
+          321.9248,
+          44.2266
+        ],
+        "postScriptName": "JCHEadA",
+        "fontSize": 39.0,
+        "lineHeight": 46.8,
+        "tracking": 82.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-026": {
+        "sourceObject": null,
+        "frame": [
+          858.6233,
+          188.9212,
+          112.6431,
+          47.5176
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 16.9417,
+        "lineHeight": 29.0,
+        "tracking": 58.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-027": {
+        "sourceObject": null,
+        "frame": [
+          158.0007,
+          239.6878,
+          866.3438,
+          216.4502
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 185.0,
+        "lineHeight": 222.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-028": {
+        "sourceObject": null,
+        "frame": [
+          61.0012,
+          67.5765,
+          761.417,
+          203.5801
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 174.0,
+        "lineHeight": 208.8,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-029": {
+        "sourceObject": null,
+        "frame": [
+          158.0007,
+          360.8719,
+          866.3438,
+          216.4502
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 185.0,
+        "lineHeight": 222.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-030": {
+        "sourceObject": null,
+        "frame": [
+          61.0012,
+          181.8553,
+          761.417,
+          203.5801
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 174.0,
+        "lineHeight": 208.8,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    },
+    "P02": {
+      "text-001": {
+        "sourceObject": null,
+        "frame": [
+          728.3108,
+          1813.6944,
+          192.2031,
+          25.0215
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 22.8925,
+        "lineHeight": 27.471,
+        "tracking": 167.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-002": {
+        "sourceObject": null,
+        "frame": [
+          68.8318,
+          1678.4776,
+          635.6191,
+          74.3066
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.5,
+        "lineHeight": 41.0,
+        "tracking": 72.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-003": {
+        "sourceObject": null,
+        "frame": [
+          68.8318,
+          1596.6671,
+          880.5957,
+          69.9062
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.5,
+        "lineHeight": 36.6,
+        "tracking": 72.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-004": {
+        "sourceObject": null,
+        "frame": [
+          68.8318,
+          1544.6671,
+          921.1904,
+          33.3066
+        ],
+        "postScriptName": "PingFangSC-Light",
+        "fontSize": 30.5,
+        "lineHeight": 36.6,
+        "tracking": 72.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": true
+      },
+      "text-005": {
+        "sourceObject": null,
+        "frame": [
+          603.3094,
+          1442.9947,
+          376.0791,
+          64.1299
+        ],
+        "postScriptName": "Italianno-Regular",
+        "fontSize": 55.0,
+        "lineHeight": 66.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-006": {
+        "sourceObject": null,
+        "frame": [
+          166.3792,
+          1433.0846,
+          202.5732,
+          25.0215
+        ],
+        "postScriptName": "MyriadConceptRoman-Bold",
+        "fontSize": 22.8925,
+        "lineHeight": 27.471,
+        "tracking": 167.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-007": {
+        "sourceObject": null,
+        "frame": [
+          822.409,
+          1271.858,
+          136.624,
+          44.3428
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 12.5,
+        "lineHeight": 15.0,
+        "tracking": 40.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-008": {
+        "sourceObject": null,
+        "frame": [
+          835.0916,
+          826.6549,
+          87.0464,
+          31.2422
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 13.0,
+        "lineHeight": 15.6,
+        "tracking": 61.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-009": {
+        "sourceObject": null,
+        "frame": [
+          67.2903,
+          982.8751,
+          122.9023,
+          37.7432
+        ],
+        "postScriptName": "CourierNewPS-BoldMT",
+        "fontSize": 14.0,
+        "lineHeight": 16.8,
+        "tracking": 71.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-010": {
+        "sourceObject": null,
+        "frame": [
+          67.8318,
+          908.3292,
+          321.8242,
+          22.7461
+        ],
+        "postScriptName": "HelveticaNeue-Bold",
+        "fontSize": 17.0,
+        "lineHeight": 20.4,
+        "tracking": 60.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-011": {
+        "sourceObject": null,
+        "frame": [
+          67.8318,
+          876.3638,
+          289.4204,
+          27.1084
+        ],
+        "postScriptName": "CourierNewPSMT",
+        "fontSize": 18.5,
+        "lineHeight": 22.2,
+        "tracking": 54.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-012": {
+        "sourceObject": null,
+        "frame": [
+          65.8318,
+          809.191,
+          246.5327,
+          68.2383
+        ],
+        "postScriptName": "HelveticaNeue-Bold",
+        "fontSize": 51.0,
+        "lineHeight": 61.2,
+        "tracking": 137.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-013": {
+        "sourceObject": null,
+        "frame": [
+          65.8318,
+          499.0645,
+          341.9321,
+          109.9229
+        ],
+        "postScriptName": "JCHEadA",
+        "fontSize": 111.0,
+        "lineHeight": 133.2,
+        "tracking": 45.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-014": {
+        "sourceObject": null,
+        "frame": [
+          858.6419,
+          216.3302,
+          126.0449,
+          18.5176
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 16.9417,
+        "lineHeight": 29.0,
+        "tracking": 58.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-015": {
+        "sourceObject": null,
+        "frame": [
+          858.6414,
+          185.3302,
+          66.3452,
+          18.5176
+        ],
+        "postScriptName": "MyriadConceptRoman-Regular",
+        "fontSize": 16.9417,
+        "lineHeight": 29.0,
+        "tracking": 58.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-016": {
+        "sourceObject": null,
+        "frame": [
+          254.8313,
+          212.6431,
+          584.0732,
+          286.6504
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 245.0,
+        "lineHeight": 294.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-017": {
+        "sourceObject": null,
+        "frame": [
+          54.8318,
+          49.2096,
+          785.123,
+          246.8691
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 211.0,
+        "lineHeight": 253.2,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-018": {
+        "sourceObject": null,
+        "frame": [
+          254.8313,
+          369.5025,
+          584.0732,
+          286.6504
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 245.0,
+        "lineHeight": 294.0,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      },
+      "text-019": {
+        "sourceObject": null,
+        "frame": [
+          54.8318,
+          184.7183,
+          785.123,
+          246.8691
+        ],
+        "postScriptName": "Glitten-Regular",
+        "fontSize": 211.0,
+        "lineHeight": 253.2,
+        "tracking": 0.0,
+        "align": "source-artwork",
+        "wrap": "source-artwork",
+        "editable": false
+      }
+    }
+  }
+}
