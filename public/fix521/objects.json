@@ -1,0 +1,1151 @@
+{
+  "layers": {
+    "cursor-1": [
+      500.4495,
+      1494.1477,
+      84.4495,
+      88.7878
+    ],
+    "cursor-2": [
+      480.4939,
+      1453.29,
+      84.4495,
+      88.7878
+    ],
+    "cursor-3": [
+      478.9686,
+      1415.9794,
+      84.4495,
+      88.7878
+    ],
+    "cursor-4": [
+      974.1975,
+      1476.7338,
+      70.0931,
+      73.6938
+    ],
+    "cursor-5": [
+      444.1975,
+      1502.7338,
+      70.0931,
+      73.6938
+    ],
+    "S02-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "S02-head": [
+      858,
+      188,
+      126,
+      43
+    ],
+    "S02-title": [
+      61,
+      70,
+      773,
+      367
+    ],
+    "S02-reflect": [
+      61,
+      203,
+      773,
+      433
+    ],
+    "S02-hero": [
+      435,
+      324,
+      470,
+      1254
+    ],
+    "S02-date": [
+      67,
+      508,
+      339,
+      416
+    ],
+    "S02-paris": [
+      791,
+      815,
+      247,
+      296
+    ],
+    "S02-close": [
+      53,
+      953,
+      307,
+      322
+    ],
+    "S02-tweed": [
+      812,
+      1110,
+      223,
+      223
+    ],
+    "S02-archive": [
+      68,
+      1253,
+      457,
+      255
+    ],
+    "S02-decor": [
+      367,
+      1016,
+      653,
+      468
+    ],
+    "S02-hand": [
+      603,
+      1450,
+      375,
+      52
+    ],
+    "S02-next": [
+      690,
+      1784,
+      329,
+      92
+    ],
+    "S03-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "S03-head": [
+      858,
+      191,
+      113,
+      42
+    ],
+    "S03-title": [
+      66,
+      74,
+      953,
+      379
+    ],
+    "S03-reflect": [
+      66,
+      219,
+      953,
+      346
+    ],
+    "S03-hero": [
+      0,
+      392,
+      540,
+      794
+    ],
+    "S03-map": [
+      515,
+      463,
+      511,
+      375
+    ],
+    "S03-city1": [
+      737,
+      607,
+      292,
+      421
+    ],
+    "S03-route1": [
+      751,
+      627,
+      116,
+      42
+    ],
+    "S03-city2": [
+      480,
+      645,
+      307,
+      492
+    ],
+    "S03-route2": [
+      645,
+      559,
+      102,
+      95
+    ],
+    "S03-city3": [
+      637,
+      547,
+      424,
+      715
+    ],
+    "S03-route3": [
+      653,
+      570,
+      216,
+      194
+    ],
+    "S03-city4": [
+      488,
+      746,
+      411,
+      651
+    ],
+    "S03-archive": [
+      57,
+      1200,
+      462,
+      261
+    ],
+    "S03-decor": [
+      456,
+      844,
+      563,
+      651
+    ],
+    "S03-hand": [
+      548,
+      1462,
+      395,
+      52
+    ],
+    "S03-next": [
+      690,
+      1784,
+      330,
+      92
+    ],
+    "S05-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "S05-head": [
+      849,
+      189,
+      115,
+      47
+    ],
+    "S05-title": [
+      69,
+      44,
+      911,
+      373
+    ],
+    "S05-reflect": [
+      69,
+      173,
+      911,
+      401
+    ],
+    "S05-hero": [
+      0,
+      373,
+      613,
+      827
+    ],
+    "S05-date": [
+      0,
+      322,
+      1039,
+      572
+    ],
+    "S05-tv": [
+      404,
+      716,
+      613,
+      499
+    ],
+    "S05-left": [
+      43,
+      962,
+      328,
+      318
+    ],
+    "S05-right": [
+      790,
+      1216,
+      253,
+      268
+    ],
+    "S05-cute": [
+      518,
+      1219,
+      271,
+      241
+    ],
+    "S05-archive": [
+      70,
+      1227,
+      408,
+      316
+    ],
+    "S05-decor": [
+      427,
+      751,
+      586,
+      786
+    ],
+    "S05-hand": [
+      550,
+      1499,
+      413,
+      55
+    ],
+    "S05-next": [
+      690,
+      1784,
+      329,
+      92
+    ],
+    "S01-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "S01-title": [
+      36,
+      59,
+      1043,
+      441
+    ],
+    "S01-hero": [
+      160,
+      352,
+      920,
+      1380
+    ],
+    "S01-date1": [
+      78,
+      619,
+      143,
+      67
+    ],
+    "S01-date2": [
+      128,
+      898,
+      128,
+      59
+    ],
+    "S01-folder": [
+      46,
+      1126,
+      493,
+      423
+    ],
+    "S01-photo1": [
+      38,
+      1185,
+      240,
+      181
+    ],
+    "S01-photo2": [
+      389,
+      1186,
+      236,
+      287
+    ],
+    "S01-photo3": [
+      140,
+      1164,
+      226,
+      198
+    ],
+    "S01-photo4": [
+      249,
+      1170,
+      222,
+      192
+    ],
+    "S01-flower": [
+      567,
+      1166,
+      113,
+      113
+    ],
+    "S01-hand": [
+      44,
+      1550,
+      491,
+      206
+    ],
+    "S01-year": [
+      705,
+      1290,
+      321,
+      145
+    ],
+    "S01-next": [
+      690,
+      1784,
+      329,
+      92
+    ],
+    "S04-base": [
+      0,
+      0,
+      1080,
+      1920
+    ],
+    "S04-title": [
+      60,
+      104,
+      967,
+      358
+    ],
+    "S04-reflect": [
+      60,
+      190,
+      967,
+      414
+    ],
+    "S04-hero": [
+      280,
+      376,
+      800,
+      715
+    ],
+    "S04-head": [
+      858,
+      189,
+      146,
+      44
+    ],
+    "S04-date": [
+      66,
+      467,
+      286,
+      387
+    ],
+    "S04-detail-label": [
+      66,
+      892,
+      162,
+      30
+    ],
+    "S04-detail": [
+      65,
+      902,
+      247,
+      196
+    ],
+    "S04-right1": [
+      805,
+      895,
+      220,
+      288
+    ],
+    "S04-film": [
+      67,
+      1065,
+      647,
+      432
+    ],
+    "S04-right2": [
+      620,
+      1232,
+      206,
+      178
+    ],
+    "S04-right3": [
+      778,
+      1219,
+      217,
+      176
+    ],
+    "S04-detail2": [
+      523,
+      1171,
+      482,
+      352
+    ],
+    "S04-decor": [
+      554,
+      1087,
+      459,
+      430
+    ],
+    "S04-hand": [
+      69,
+      1508,
+      479,
+      50
+    ],
+    "S04-entrance": [
+      562,
+      1410,
+      414,
+      71
+    ],
+    "S04-next": [
+      690,
+      1784,
+      329,
+      92
+    ]
+  },
+  "sourceGroups": {
+    "S02-head": [
+      "volume"
+    ],
+    "S02-title": [
+      "title-paris",
+      "title-bonjour"
+    ],
+    "S02-reflect": [
+      "reflection"
+    ],
+    "S02-hero": [
+      "portrait"
+    ],
+    "S02-date": [
+      "show-information",
+      "date"
+    ],
+    "S02-paris": [
+      "photo-paris"
+    ],
+    "S02-close": [
+      "photo-close-up"
+    ],
+    "S02-tweed": [
+      "photo-tweed"
+    ],
+    "S02-archive": [
+      "archive-open",
+      "archive-front",
+      "archive-venue",
+      "archive-backstage",
+      "archive-back"
+    ],
+    "S02-decor": [
+      "star-right",
+      "star-left",
+      "flower"
+    ],
+    "S02-hand": [
+      "handwriting"
+    ],
+    "S02-next": [
+      "NEXT MEMORY",
+      "GroupItem",
+      "PathItem",
+      "PathItem"
+    ],
+    "S03-head": [
+      "volume"
+    ],
+    "S03-title": [
+      "title-second",
+      "title-first"
+    ],
+    "S03-reflect": [
+      "reflection"
+    ],
+    "S03-hero": [
+      "portrait"
+    ],
+    "S03-map": [
+      "map",
+      "date-range"
+    ],
+    "S03-city1": [
+      "card-taipei",
+      "node-taipei"
+    ],
+    "S03-route1": [
+      "route-macau"
+    ],
+    "S03-city2": [
+      "card-macau",
+      "node-macau"
+    ],
+    "S03-route2": [
+      "route-chongqing"
+    ],
+    "S03-city3": [
+      "card-chongqing",
+      "node-chongqing"
+    ],
+    "S03-route3": [
+      "route-manila"
+    ],
+    "S03-city4": [
+      "card-manila",
+      "node-manila"
+    ],
+    "S03-archive": [
+      "archive-open",
+      "archive-front",
+      "archive-photo-right",
+      "archive-photo-left",
+      "archive-back"
+    ],
+    "S03-decor": [
+      "star-letter",
+      "star-upper",
+      "flower"
+    ],
+    "S03-hand": [
+      "handwriting"
+    ],
+    "S03-next": [
+      "next-arrow",
+      "next-button"
+    ],
+    "S05-head": [
+      "04_VOLUME_ART"
+    ],
+    "S05-title": [
+      "02_TITLE_ART"
+    ],
+    "S05-reflect": [
+      "03_REFLECTION_ART"
+    ],
+    "S05-hero": [
+      "07_MAIN_CHARACTER_ART"
+    ],
+    "S05-date": [
+      "06_EVENT_TEXT_ART",
+      "05_DATE_ART",
+      "17_SPORTS_ELEMENTS_ART"
+    ],
+    "S05-tv": [
+      "12_TV_TEXT_ART",
+      "11_TV_CONTROLS_ART",
+      "09_TV_SCREEN_MASK_ART",
+      "08_TV_BODY_ART"
+    ],
+    "S05-left": [
+      "14_PHOTO_02_ART",
+      "READY, SET, GO!"
+    ],
+    "S05-right": [
+      "16_PHOTO_04_ART"
+    ],
+    "S05-cute": [
+      "VIDEO_PLACEHOLDER_02_CUTE_ART",
+      "29_CUTE_FRAME_ART",
+      "SPORTS DAY HIGHLIGHTS"
+    ],
+    "S05-archive": [
+      "20_ARCHIVE_ARROW_ART",
+      "30_ARCHIVE_LABEL_ART",
+      "18_ARCHIVE_FOLDER_FRONT_ART",
+      "19_ARCHIVE_PHOTO_RIGHT_ART",
+      "19_ARCHIVE_PHOTO_LEFT_ART",
+      "18_ARCHIVE_FOLDER_BACK_ART"
+    ],
+    "S05-decor": [
+      "23_STARS_ART",
+      "22_FLOWER_ART"
+    ],
+    "S05-hand": [
+      "24_HANDWRITING_ART"
+    ],
+    "S05-next": [
+      "26_NEXT_BUTTON_ART"
+    ],
+    "S01-title": [
+      "Annual Report",
+      "Annual Report",
+      "Baby",
+      " Miu’s",
+      "Baby",
+      " Miu’s"
+    ],
+    "S01-hero": [
+      "07 Portrait cutout 图像"
+    ],
+    "S01-date1": [
+      "2001",
+      "PathItem"
+    ],
+    "S01-date2": [
+      "1125",
+      "PathItem"
+    ],
+    "S01-folder": [
+      "14 Folder front 图像",
+      "09 Folder back 图像"
+    ],
+    "S01-photo1": [
+      "10 Photo 01 图像"
+    ],
+    "S01-photo2": [
+      "11 Photo 02 图像"
+    ],
+    "S01-photo3": [
+      "12 Photo 03 图像"
+    ],
+    "S01-photo4": [
+      "13 Photo 04 图像"
+    ],
+    "S01-flower": [
+      "BpKj3y.tif"
+    ],
+    "S01-hand": [
+      "About Miunatsha"
+    ],
+    "S01-year": [
+      "2026"
+    ],
+    "S01-next": [
+      "START REWIND",
+      "GroupItem",
+      "PathItem",
+      "PathItem"
+    ],
+    "S04-title": [
+      "Adobe Illustrator_ART"
+    ],
+    "S04-reflect": [
+      "Adobe Illustrator_ART"
+    ],
+    "S04-hero": [
+      "Adobe Illustrator_ART"
+    ],
+    "S04-head": [
+      "Adobe Illustrator_ART"
+    ],
+    "S04-date": [
+      "Adobe Illustrator_ART",
+      "Adobe Illustrator_ART"
+    ],
+    "S04-detail-label": [
+      "01 / SCENE DETAIL"
+    ],
+    "S04-detail": [
+      "GroupItem"
+    ],
+    "S04-right1": [
+      "Adobe Illustrator_ART"
+    ],
+    "S04-film": [
+      "Adobe Illustrator_ART"
+    ],
+    "S04-right2": [
+      "Adobe Illustrator_ART"
+    ],
+    "S04-right3": [
+      "Adobe Illustrator_ART"
+    ],
+    "S04-detail2": [
+      "Adobe Illustrator_ART",
+      "Adobe Illustrator_ART"
+    ],
+    "S04-decor": [
+      "Adobe Illustrator_ART",
+      "Adobe Illustrator_ART"
+    ],
+    "S04-hand": [
+      "Adobe Illustrator_ART"
+    ],
+    "S04-entrance": [
+      "Adobe Illustrator_ART",
+      "Adobe Illustrator_ART"
+    ],
+    "S04-next": [
+      "Adobe Illustrator_ART"
+    ]
+  },
+  "photos": {
+    "cover-1": {
+      "page": 1,
+      "objectIndex": 2520,
+      "name": "10 Photo 01 图像",
+      "parent": "图层 1",
+      "initialAngle": 0.0,
+      "matrixBAfter": 0.0,
+      "exportPixels": [
+        1116,
+        1385
+      ],
+      "bakedCardRotationCorrection": -14.1
+    },
+    "cover-2": {
+      "page": 1,
+      "objectIndex": 2519,
+      "name": "11 Photo 02 图像",
+      "parent": "图层 1",
+      "initialAngle": 0.0,
+      "matrixBAfter": 0.0,
+      "exportPixels": [
+        1120,
+        1391
+      ],
+      "bakedCardRotationCorrection": 12.84
+    },
+    "cover-3": {
+      "page": 1,
+      "objectIndex": 2518,
+      "name": "12 Photo 03 图像",
+      "parent": "图层 1",
+      "initialAngle": 0.0,
+      "matrixBAfter": 0.0,
+      "exportPixels": [
+        1177,
+        1462
+      ],
+      "bakedCardRotationCorrection": -7.13
+    },
+    "cover-4": {
+      "page": 1,
+      "objectIndex": 2517,
+      "name": "13 Photo 04 图像",
+      "parent": "图层 1",
+      "initialAngle": 0.0,
+      "matrixBAfter": 0.0,
+      "exportPixels": [
+        1188,
+        1475
+      ],
+      "bakedCardRotationCorrection": 5.74
+    },
+    "paris-hero": {
+      "page": 2,
+      "objectIndex": 2458,
+      "name": "",
+      "parent": "portrait",
+      "initialAngle": 0.0,
+      "matrixBAfter": 0.0,
+      "exportPixels": [
+        598,
+        1550
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "paris-card": {
+      "page": 2,
+      "objectIndex": 2438,
+      "name": "",
+      "parent": "",
+      "initialAngle": -8.0,
+      "matrixBAfter": 5.19167448995879e-10,
+      "exportPixels": [
+        1160,
+        1553
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "paris-close": {
+      "page": 2,
+      "objectIndex": 2448,
+      "name": "",
+      "parent": "",
+      "initialAngle": 8.0,
+      "matrixBAfter": -1.39651211694688e-09,
+      "exportPixels": [
+        1138,
+        1551
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "paris-tweed": {
+      "page": 2,
+      "objectIndex": 2432,
+      "name": "",
+      "parent": "",
+      "initialAngle": -11.0,
+      "matrixBAfter": 2.19244235791944e-09,
+      "exportPixels": [
+        1398,
+        1551
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "paris-back": {
+      "page": 2,
+      "objectIndex": 2424,
+      "name": "wrqbtW",
+      "parent": "wrqbtW",
+      "initialAngle": 7.7589,
+      "matrixBAfter": -3.35786050724011e-10,
+      "exportPixels": [
+        1152,
+        1539
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "paris-venue": {
+      "page": 2,
+      "objectIndex": 2418,
+      "name": "",
+      "parent": "",
+      "initialAngle": -8.0,
+      "matrixBAfter": 3.63036340649617e-10,
+      "exportPixels": [
+        1166,
+        1547
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "world-hero": {
+      "page": 3,
+      "objectIndex": 2308,
+      "name": "",
+      "parent": "portrait",
+      "initialAngle": 0.0,
+      "matrixBAfter": 0.0,
+      "exportPixels": [
+        1127,
+        1550
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "world-taipei": {
+      "page": 3,
+      "objectIndex": 2296,
+      "name": "",
+      "parent": "",
+      "initialAngle": -6.9414,
+      "matrixBAfter": 7.81768864182638e-10,
+      "exportPixels": [
+        1160,
+        1550
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "world-macau": {
+      "page": 3,
+      "objectIndex": 2286,
+      "name": "",
+      "parent": "",
+      "initialAngle": 7.0,
+      "matrixBAfter": -7.66683908373036e-10,
+      "exportPixels": [
+        1534,
+        1548
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "world-chongqing": {
+      "page": 3,
+      "objectIndex": 2274,
+      "name": "",
+      "parent": "",
+      "initialAngle": -7.0,
+      "matrixBAfter": 1.0018270655292e-09,
+      "exportPixels": [
+        1480,
+        1551
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "world-manila": {
+      "page": 3,
+      "objectIndex": 2260,
+      "name": "t5nliR",
+      "parent": "t5nliR",
+      "initialAngle": 6.2404,
+      "matrixBAfter": -7.0404390888456e-10,
+      "exportPixels": [
+        1163,
+        1548
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "world-left": {
+      "page": 3,
+      "objectIndex": 2252,
+      "name": "",
+      "parent": "",
+      "initialAngle": 9.0,
+      "matrixBAfter": -9.56186639038055e-10,
+      "exportPixels": [
+        1162,
+        1550
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "world-right": {
+      "page": 3,
+      "objectIndex": 2247,
+      "name": "",
+      "parent": "",
+      "initialAngle": -8.0,
+      "matrixBAfter": 1.058557564504e-09,
+      "exportPixels": [
+        1550,
+        1407
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "drama-hero": {
+      "page": 4,
+      "objectIndex": 2172,
+      "name": "PARN CUTOUT",
+      "parent": "Adobe Illustrator_ART",
+      "initialAngle": 0.0,
+      "matrixBAfter": 0.0,
+      "exportPixels": [
+        1550,
+        1292
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "drama-detail": {
+      "page": 4,
+      "objectIndex": 2014,
+      "name": "",
+      "parent": "",
+      "initialAngle": 7.8653,
+      "matrixBAfter": -2.39812878155234e-10,
+      "exportPixels": [
+        1549,
+        1031
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "drama-ceremony": {
+      "page": 4,
+      "objectIndex": 2142,
+      "name": "",
+      "parent": "",
+      "initialAngle": -7.0,
+      "matrixBAfter": 5.47933508286878e-10,
+      "exportPixels": [
+        1033,
+        1549
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "drama-necklace": {
+      "page": 4,
+      "objectIndex": 2127,
+      "name": "VIDEO PLACEHOLDER EP03 FRAME",
+      "parent": "VIDEO PLACEHOLDER CLIPPING GROUP",
+      "initialAngle": 5.0,
+      "matrixBAfter": -5.35009224473525e-10,
+      "exportPixels": [
+        1550,
+        871
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "drama-behind-left": {
+      "page": 4,
+      "objectIndex": 2066,
+      "name": "",
+      "parent": "",
+      "initialAngle": 8.6536,
+      "matrixBAfter": -2.37854396336191e-10,
+      "exportPixels": [
+        1163,
+        1551
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "drama-behind-right": {
+      "page": 4,
+      "objectIndex": 2061,
+      "name": "",
+      "parent": "",
+      "initialAngle": -7.8307,
+      "matrixBAfter": 2.27189365097853e-10,
+      "exportPixels": [
+        1552,
+        1033
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "sports-hero": {
+      "page": 5,
+      "objectIndex": 1991,
+      "name": "MIU CUTOUT",
+      "parent": "07_MAIN_CHARACTER_ART",
+      "initialAngle": 0.0,
+      "matrixBAfter": 0.0,
+      "exportPixels": [
+        1172,
+        1550
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "sports-left": {
+      "page": 5,
+      "objectIndex": 1924,
+      "name": "",
+      "parent": "",
+      "initialAngle": 8.0,
+      "matrixBAfter": -8.3780168473676e-10,
+      "exportPixels": [
+        1550,
+        1359
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "sports-right": {
+      "page": 5,
+      "objectIndex": 1915,
+      "name": "",
+      "parent": "",
+      "initialAngle": -9.0,
+      "matrixBAfter": 1.36172550890761e-09,
+      "exportPixels": [
+        1176,
+        1553
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "sports-cute": {
+      "page": 5,
+      "objectIndex": 1904,
+      "name": "VIDEO_PLACEHOLDER_02_CUTE_FRAME",
+      "parent": "VIDEO PLACEHOLDER 02 CUTE CROP",
+      "initialAngle": 7.0,
+      "matrixBAfter": -2.54083695872827e-10,
+      "exportPixels": [
+        1163,
+        1549
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "sports-archive-left": {
+      "page": 5,
+      "objectIndex": 1897,
+      "name": "",
+      "parent": "",
+      "initialAngle": 8.0,
+      "matrixBAfter": -6.46734062771038e-10,
+      "exportPixels": [
+        1550,
+        931
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "sports-archive-right": {
+      "page": 5,
+      "objectIndex": 1890,
+      "name": "",
+      "parent": "",
+      "initialAngle": -9.0,
+      "matrixBAfter": 8.55462778205933e-10,
+      "exportPixels": [
+        1184,
+        1550
+      ],
+      "bakedCardRotationCorrection": 0
+    },
+    "sports-tv-original": {
+      "page": 5,
+      "objectIndex": 1957,
+      "name": "VIDEO_PLACEHOLDER_01_TV_FRAME",
+      "parent": "VIDEO PLACEHOLDER 01 TV CROP",
+      "initialAngle": 0.0,
+      "matrixBAfter": 0.0,
+      "exportPixels": [
+        1164,
+        1551
+      ],
+      "bakedCardRotationCorrection": 0
+    }
+  },
+  "tv": {
+    "rect": [
+      444,
+      863,
+      400,
+      300
+    ],
+    "path": "M 23.0 0.0 C 23.0 0.0 377.0 0.0 377.0 0.0 C 389.7025 0.0 400.0 10.2975 400.0 23.0 C 400.0 23.0 400.0 277.0 400.0 277.0 C 400.0 289.7025 389.7025 300.0 377.0 300.0 C 377.0 300.0 23.0 300.0 23.0 300.0 C 10.2975 300.0 0.0 289.7025 0.0 277.0 C 0.0 277.0 0.0 23.0 0.0 23.0 C 0.0 10.2975 10.2975 0.0 23.0 0.0 Z",
+    "maskSource": "VIDEO_PLACEHOLDER_01_TV_MASK"
+  }
+}
