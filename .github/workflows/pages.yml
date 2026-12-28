@@ -16,11 +16,15 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/configure-pages@v5
       - name: Restore and verify the concert MP4
         run: |
           cat release-media/seasonal-wind.part-* > public/media/seasonal-wind.mp4
           echo 'c77d3b78591d24094597f2e900167216ef300660f207013b41523b7eadc28340  public/media/seasonal-wind.mp4' | sha256sum -c -
+      - name: Version the browser module graph
+        run: python3 .github/scripts/version_modules.py
       - uses: actions/upload-pages-artifact@v4
         with:
           path: public

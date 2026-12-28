@@ -5,6 +5,19 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>MIU’S ANNUAL REPORT 2026</title>
   <link rel="stylesheet" href="./stage.css">
+  <script>
+    const coverHash = location.hash.toUpperCase();
+    if (!coverHash || coverHash === '#P01') {
+      for (const name of ['S01-base', 'S01-title']) {
+        const link = document.createElement('link');
+        link.rel = 'preload';
+        link.as = 'image';
+        link.fetchPriority = 'high';
+        link.href = './fix521/' + name + '.webp';
+        document.head.append(link);
+      }
+    }
+  </script>
 </head>
 <body>
   <header class="toolbar">

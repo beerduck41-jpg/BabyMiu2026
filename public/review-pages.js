@@ -1,3 +1,4 @@
+import { displaySource, warmImages } from './asset-load.js';
 const file = './native/';
 const artwork = await fetch(file + 'objects.json').then(response => {
   if (!response.ok) throw new Error('无法加载 V5.2 图层坐标。');
@@ -36,6 +37,7 @@ async function arrive(api, node, duration = 370, frames = [{ opacity: 0 }, { opa
 }
 
 async function steps(api, names) {
+  if (names.length > 1) warmImages(names.slice(1).map(name=>file+name+'.webp'),api.signal);
   for (const name of names) {
     if (api.signal.aborted) return;
     await arrive(api, visual(api, name), name.endsWith('base') ? 290 : 370);
@@ -134,7 +136,7 @@ function makeTrack(api, {
       tile.style[cross] = '0';
       if (repeat) tile.tabIndex = -1;
       const image = new Image();
-      image.src = entry.thumbnail;
+      image.src = displaySource(entry.thumbnail);
       image.alt = '';
       image.style.width = entry.width + 'px';
       image.style.height = entry.height + 'px';
@@ -419,12 +421,6 @@ export async function viral(api) {
   const video = api.tiktokPlayer();
   await paintedStage('B');
 
-  await revealArtwork(api, 'R17-section-title', 390);
-  await revealArtwork(api, 'R17-section-subtitle', 340);
-  await revealArtwork(api, 'R17-film', 440);
-  await paintedStage('C');
-  if (api.signal.aborted) return;
-
   let offset = 0;
   const entries = api.entry('P17', 'film-labels').map((label, i) => {
     const src = './media/tiktok-' + (i + 1) + '.jpg';
@@ -432,6 +428,13 @@ export async function viral(api) {
     offset += entry.height + 12;
     return entry;
   });
+  warmImages(entries.map(entry=>entry.thumbnail),api.signal);
+  await revealArtwork(api, 'R17-section-title', 390);
+  await revealArtwork(api, 'R17-section-subtitle', 340);
+  await revealArtwork(api, 'R17-film', 440);
+  await paintedStage('C');
+  if (api.signal.aborted) return;
+
   const track = makeTrack(api, {
     name: 'viral-track', viewport: [590, 579, 403, 632], entries, axis: 'y', length: offset, speed: 30, wheel: true, locked: true,
     onSelect: (index, done) => {
@@ -635,6 +638,7 @@ export async function hongKongPage(api) {
       () => api.gallery(api.canvas.querySelector('[data-entered="R16-farewell"]') ? photos : available,
         index, undefined, api.word('hongKongArchive')));
   }
+  warmImages(hongKongPhotos.slice(1,5).map(([part])=>file+part+'.webp'),api.signal);
   for (let i = 0; i < 5 && !api.signal.aborted; i++) {
     await addPhoto(i);
     if (api.signal.aborted) return;
@@ -736,18 +740,31 @@ export async function fashion(api) {
     const targets=[...rail.node.querySelectorAll('[data-entry="6"]')].map(tile=>{
       const im=new Image();im.alt='';im.className='fashion-gif';tile.append(im);return {im,tile};
     });
-    const images=frames.map(frame=>{const img=new Image();img.src=frame.url;return img;});
+    const images=new Map();
+    function queue(index) {
+      for (let i=0;i<4;i++){
+        const at=(index+i)%frames.length;
+        if(images.has(at))continue;
+        const img=new Image();
+        img.fetchPriority='low';
+        img.src=frames[at].url;
+        images.set(at,img);
+      }
+    }
     let index=0,last=0,carried=0,raf;
     function loop(time){
       const bounds=rail.node.getBoundingClientRect();
-      const visible=targets.filter(({tile})=>{
-        const b=tile.getBoundingClientRect();
-        return b.bottom>bounds.top&&b.top<bounds.bottom;
-      });
+      const tiles=targets.map(target=>({ ...target, section:target.tile.getBoundingClientRect() }));
+      const visible=tiles.filter(({section})=>section.bottom>bounds.top&&section.top<bounds.bottom);
+      if(tiles.some(({section})=>section.bottom>bounds.top-160&&section.top<bounds.bottom+160)){
+        queue(index);
+      }
       if(visible.length){
         carried+=last?Math.min(time-last,75):0;
-        if(carried>=frames[index].hold&&images[index].complete){
-          visible.forEach(({im})=>{im.src=images[index].src;});
+        const frame=images.get(index);
+        if(carried>=frames[index].hold&&frame?.complete){
+          if(frame.naturalWidth)visible.forEach(({im})=>{im.src=frame.src;});
+          else images.delete(index);
           index=(index+1)%frames.length;carried=0;
         }
       }

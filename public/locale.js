@@ -2,13 +2,16 @@ const load = url => fetch(url).then(response => {
   if (!response.ok) throw new Error('无法加载语言资源 '+url);
   return response.json();
 });
-const fallback = await load('./locales/zh-CN.json');
 const requested = new URLSearchParams(location.search).get('lang');
-const suggestion = requested === 'en-US' ? await load('./locales/en-US.json') : fallback;
-const current = suggestion.status === 'active' ? suggestion : fallback;
+const [fallback, suggestion, assets] = await Promise.all([
+  load('./locales/zh-CN.json'),
+  requested === 'en-US' ? load('./locales/en-US.json') : null,
+  load('./text-assets.json'),
+]);
+const current = suggestion?.status === 'active' ? suggestion : fallback;
 document.documentElement.lang = current.locale;
-export const textAssets = await load('./text-assets.json');
-const layout = await load('./layout/'+current.locale+'.json');
+export const textAssets = assets;
+const layout = current.locale !== fallback.locale ? await load('./layout/'+current.locale+'.json') : null;
 export const word = id => current.controls[id] ?? fallback.controls[id] ?? id;
 export const entry = (page,id) => current.pages[page]?.[id] ?? fallback.pages[page]?.[id] ?? '';
 

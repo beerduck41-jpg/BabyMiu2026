@@ -1,9 +1,9 @@
+import { warmImages } from './asset-load.js';
 const root='./fix521/';
 const data=await fetch(root+'objects.json').then(response=>{
   if(!response.ok)throw new Error('前五页图层坐标无法读取');
   return response.json();
 });
-const bank=new Map();
 const coverEntries=[
   ['photo-01.jpg','封面照片 1',600,600],
   ['photo-02.jpg','封面照片 2',794,1080],
@@ -61,14 +61,10 @@ const pages={
 };
 
 function readImage(src) {
-  if(!bank.has(src)) {
-    const image=new Image();
-    image.src=src;
-    const ready=image.decode();
-    ready.catch(()=>bank.delete(src));
-    bank.set(src,{image,ready});
-  }
-  return bank.get(src);
+  const image=new Image();
+  image.decoding='async';
+  image.src=src;
+  return {image,ready:image.decode()};
 }
 const thumb=key=>root+'thumb-'+key+'.webp';
 const full=key=>root+'photo-'+key+'.webp';
@@ -119,6 +115,7 @@ function openPhotos(api,items,heading,index=0,{cover=false}={}) {
     const hi=readImage(full(key));
     const lo=readImage(thumb(key));
     image.src=hi.image.complete&&hi.image.naturalWidth?hi.image.src:lo.image.src;
+    lo.ready.catch(()=>{});
     hi.ready.then(()=>{
       if(d.open&&generation===request)image.src=hi.image.src;
     }).catch(()=>{});
@@ -190,10 +187,10 @@ function waveform(api) {
   api.cleanup(()=>cancelAnimationFrame(raf));
 }
 export async function repairedCover(api) {
-  if(!navigator.connection?.saveData){
-    for(const key of ['S01-title','S01-hero']) readImage(root+key+'.webp');
-  }
-  await show(api,'S01-base',200);
+  const base=show(api,'S01-base',200);
+  warmImages(['title','hero','date1','date2','folder','photo1','photo2','photo3','photo4','flower','hand','year','next']
+    .map(part=>root+'S01-'+part+'.webp'),api.signal);
+  await base;
   if(api.signal.aborted)return;
   await show(api,'S01-title',760);
   if(api.signal.aborted)return;
@@ -243,7 +240,9 @@ async function pageCopy(api,code,ids) {
 export async function repairedEditorial(api,page) {
   const spec=pages[page];
   const code='S0'+page;
-  await show(api,code+'-base',220);
+  const base=show(api,code+'-base',220);
+  warmImages(spec.sequence.map(part=>part==='poster'?root+'sports-poster.jpg':root+code+'-'+part+'.webp'),api.signal);
+  await base;
   for(const part of spec.sequence) {
     if(api.signal.aborted)return;
     if(part==='poster') {
