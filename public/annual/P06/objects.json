@@ -1,0 +1,29 @@
+{
+  "id": "P06",
+  "objects": {
+    "arrow": {
+      "file": "arrow.webp",
+      "rect": [
+        947,
+        1810,
+        85,
+        84
+      ],
+      "illustratorIds": [
+        "1979"
+      ]
+    },
+    "volume": {
+      "file": "volume.webp",
+      "rect": [
+        848,
+        198,
+        75,
+        39
+      ],
+      "illustratorIds": [
+        "1903"
+      ]
+    }
+  }
+}

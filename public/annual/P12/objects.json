@@ -1,0 +1,17 @@
+{
+  "id": "P12",
+  "objects": {
+    "volume": {
+      "file": "volume.webp",
+      "rect": [
+        866,
+        66,
+        150,
+        48
+      ],
+      "illustratorIds": [
+        "2467"
+      ]
+    }
+  }
+}

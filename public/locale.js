@@ -4,7 +4,7 @@ const load = url => fetch(url).then(response => {
 });
 const requested = new URLSearchParams(location.search).get('lang');
 const [fallback, suggestion, assets] = await Promise.all([
-  load('./locales/zh-CN.json'),
+  load('./locales/zh-CN.json?v=20261228-20'),
   requested === 'en-US' ? load('./locales/en-US.json') : null,
   load('./text-assets.json'),
 ]);

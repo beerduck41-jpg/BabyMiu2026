@@ -1,0 +1,971 @@
+{
+  "id": "P03",
+  "objects": {
+    "base": {
+      "file": "base.webp",
+      "rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "illustratorIds": [
+        "3490",
+        "3255",
+        "3249"
+      ]
+    },
+    "title": {
+      "file": "title.webp",
+      "rect": [
+        56,
+        62,
+        974,
+        400
+      ],
+      "illustratorIds": [
+        "3263",
+        "3261"
+      ]
+    },
+    "reflection": {
+      "file": "reflection.webp",
+      "rect": [
+        56,
+        176,
+        974,
+        407
+      ],
+      "illustratorIds": [
+        "3257"
+      ]
+    },
+    "info": {
+      "file": "info.webp",
+      "rect": [
+        527,
+        174,
+        454,
+        380
+      ],
+      "illustratorIds": [
+        "3270",
+        "3269",
+        "3267",
+        "3266"
+      ]
+    },
+    "map": {
+      "file": "map.webp",
+      "rect": [
+        500,
+        545,
+        541,
+        483
+      ],
+      "illustratorIds": [
+        "3290",
+        "3289",
+        "3288",
+        "3287",
+        "3286",
+        "3285",
+        "3284",
+        "3283",
+        "3282",
+        "3281",
+        "3280",
+        "3279",
+        "3278",
+        "3277",
+        "3276",
+        "3275",
+        "3274",
+        "3273",
+        "3272",
+        "3347"
+      ]
+    },
+    "hero": {
+      "file": "hero.webp",
+      "rect": [
+        0,
+        384,
+        1080,
+        1536
+      ],
+      "illustratorIds": [
+        "3484",
+        "3357",
+        "3349"
+      ]
+    },
+    "nav": {
+      "file": "nav.webp",
+      "rect": [
+        685,
+        1779,
+        340,
+        101
+      ],
+      "illustratorIds": [
+        "3515",
+        "3495"
+      ]
+    },
+    "hand": {
+      "file": "hand.webp",
+      "rect": [
+        543,
+        1500,
+        481,
+        94
+      ],
+      "illustratorIds": [
+        "3482",
+        "3473"
+      ]
+    },
+    "archive": {
+      "file": "archive.webp",
+      "rect": [
+        56,
+        1468,
+        446,
+        119
+      ],
+      "illustratorIds": [
+        "3486",
+        "3465"
+      ]
+    },
+    "paragraph1": {
+      "file": "paragraph1.webp",
+      "rect": [
+        63,
+        1589,
+        509,
+        42
+      ],
+      "illustratorIds": [
+        "3477"
+      ]
+    },
+    "paragraph2": {
+      "file": "paragraph2.webp",
+      "rect": [
+        63,
+        1627,
+        803,
+        42
+      ],
+      "illustratorIds": [
+        "3478"
+      ]
+    },
+    "paragraph3": {
+      "file": "paragraph3.webp",
+      "rect": [
+        63,
+        1665,
+        626,
+        42
+      ],
+      "illustratorIds": [
+        "3479"
+      ]
+    },
+    "paragraph4": {
+      "file": "paragraph4.webp",
+      "rect": [
+        63,
+        1703,
+        715,
+        42
+      ],
+      "illustratorIds": [
+        "3480"
+      ]
+    },
+    "pin01": {
+      "file": "pin01.webp",
+      "rect": [
+        553,
+        840,
+        47,
+        34
+      ],
+      "illustratorIds": [
+        "3304",
+        "3335"
+      ]
+    },
+    "route02": {
+      "file": "route02.webp",
+      "rect": [
+        562,
+        739,
+        230,
+        126
+      ],
+      "illustratorIds": [
+        "3292"
+      ]
+    },
+    "pin02": {
+      "file": "pin02.webp",
+      "rect": [
+        772,
+        720,
+        48,
+        39
+      ],
+      "illustratorIds": [
+        "3307",
+        "3336"
+      ]
+    },
+    "card02": {
+      "file": "card02.webp",
+      "rect": [
+        48,
+        1026,
+        247,
+        239
+      ],
+      "illustratorIds": [
+        "3360"
+      ]
+    },
+    "route03": {
+      "file": "route03.webp",
+      "rect": [
+        697,
+        737,
+        95,
+        42
+      ],
+      "illustratorIds": [
+        "3293"
+      ]
+    },
+    "pin03": {
+      "file": "pin03.webp",
+      "rect": [
+        677,
+        759,
+        40,
+        49
+      ],
+      "illustratorIds": [
+        "3310",
+        "3337"
+      ]
+    },
+    "card03": {
+      "file": "card03.webp",
+      "rect": [
+        295,
+        1028,
+        243,
+        235
+      ],
+      "illustratorIds": [
+        "3373"
+      ]
+    },
+    "route04": {
+      "file": "route04.webp",
+      "rect": [
+        625,
+        693,
+        83,
+        86
+      ],
+      "illustratorIds": [
+        "3294"
+      ]
+    },
+    "pin04": {
+      "file": "pin04.webp",
+      "rect": [
+        593,
+        673,
+        52,
+        40
+      ],
+      "illustratorIds": [
+        "3313",
+        "3338"
+      ]
+    },
+    "route05": {
+      "file": "route05.webp",
+      "rect": [
+        625,
+        693,
+        161,
+        162
+      ],
+      "illustratorIds": [
+        "3295"
+      ]
+    },
+    "pin05": {
+      "file": "pin05.webp",
+      "rect": [
+        766,
+        835,
+        49,
+        35
+      ],
+      "illustratorIds": [
+        "3316",
+        "3339"
+      ]
+    },
+    "card05": {
+      "file": "card05.webp",
+      "rect": [
+        540,
+        1028,
+        243,
+        235
+      ],
+      "illustratorIds": [
+        "3386"
+      ]
+    },
+    "route06": {
+      "file": "route06.webp",
+      "rect": [
+        694,
+        759,
+        92,
+        96
+      ],
+      "illustratorIds": [
+        "3296"
+      ]
+    },
+    "pin06": {
+      "file": "pin06.webp",
+      "rect": [
+        649,
+        748,
+        65,
+        32
+      ],
+      "illustratorIds": [
+        "3319",
+        "3340"
+      ]
+    },
+    "route07": {
+      "file": "route07.webp",
+      "rect": [
+        596,
+        759,
+        109,
+        232
+      ],
+      "illustratorIds": [
+        "3297"
+      ]
+    },
+    "pin07": {
+      "file": "pin07.webp",
+      "rect": [
+        587,
+        971,
+        49,
+        34
+      ],
+      "illustratorIds": [
+        "3322",
+        "3341"
+      ]
+    },
+    "card07": {
+      "file": "card07.webp",
+      "rect": [
+        784,
+        1027,
+        245,
+        237
+      ],
+      "illustratorIds": [
+        "3399"
+      ]
+    },
+    "route08": {
+      "file": "route08.webp",
+      "rect": [
+        596,
+        739,
+        196,
+        252
+      ],
+      "illustratorIds": [
+        "3298"
+      ]
+    },
+    "pin08": {
+      "file": "pin08.webp",
+      "rect": [
+        792,
+        742,
+        28,
+        32
+      ],
+      "illustratorIds": [
+        "3342"
+      ]
+    },
+    "card08": {
+      "file": "card08.webp",
+      "rect": [
+        50,
+        1257,
+        243,
+        235
+      ],
+      "illustratorIds": [
+        "3412"
+      ]
+    },
+    "route09": {
+      "file": "route09.webp",
+      "rect": [
+        705,
+        683,
+        87,
+        67
+      ],
+      "illustratorIds": [
+        "3299"
+      ]
+    },
+    "pin09": {
+      "file": "pin09.webp",
+      "rect": [
+        696,
+        658,
+        32,
+        45
+      ],
+      "illustratorIds": [
+        "3325",
+        "3343"
+      ]
+    },
+    "route10": {
+      "file": "route10.webp",
+      "rect": [
+        562,
+        683,
+        154,
+        182
+      ],
+      "illustratorIds": [
+        "3300"
+      ]
+    },
+    "pin10": {
+      "file": "pin10.webp",
+      "rect": [
+        572,
+        858,
+        28,
+        32
+      ],
+      "illustratorIds": [
+        "3344"
+      ]
+    },
+    "card10": {
+      "file": "card10.webp",
+      "rect": [
+        295,
+        1257,
+        243,
+        235
+      ],
+      "illustratorIds": [
+        "3425"
+      ]
+    },
+    "route11": {
+      "file": "route11.webp",
+      "rect": [
+        562,
+        767,
+        153,
+        98
+      ],
+      "illustratorIds": [
+        "3301"
+      ]
+    },
+    "pin11": {
+      "file": "pin11.webp",
+      "rect": [
+        695,
+        758,
+        44,
+        49
+      ],
+      "illustratorIds": [
+        "3328",
+        "3345"
+      ]
+    },
+    "card11": {
+      "file": "card11.webp",
+      "rect": [
+        540,
+        1257,
+        243,
+        235
+      ],
+      "illustratorIds": [
+        "3438"
+      ]
+    },
+    "route12": {
+      "file": "route12.webp",
+      "rect": [
+        704,
+        631,
+        276,
+        147
+      ],
+      "illustratorIds": [
+        "3302"
+      ]
+    },
+    "pin12": {
+      "file": "pin12.webp",
+      "rect": [
+        960,
+        622,
+        48,
+        35
+      ],
+      "illustratorIds": [
+        "3331",
+        "3346"
+      ]
+    },
+    "card12": {
+      "file": "card12.webp",
+      "rect": [
+        784,
+        1256,
+        245,
+        237
+      ],
+      "illustratorIds": [
+        "3451"
+      ]
+    }
+  },
+  "archiveHit": [
+    61,
+    1482,
+    413,
+    100
+  ],
+  "navHit": [
+    685,
+    1776,
+    340,
+    102
+  ],
+  "events": [
+    {
+      "id": "01",
+      "candidate": "01A",
+      "date": "02.01",
+      "city": "BANGKOK",
+      "verifiedCity": "BANGKOK",
+      "title": "Born to Shine Fan Meeting",
+      "lon": 100.5018,
+      "lat": 13.7563,
+      "source": "HD_Originals/01_01A.jpg",
+      "display": "display01.webp",
+      "width": 1365,
+      "height": 2048,
+      "displayWidth": 560,
+      "displayHeight": 840,
+      "detail": "Phenix Grand Ballroom，曼谷。活动报道可与票务交叉核对。",
+      "pin": [
+        567.22,
+        859.18
+      ],
+      "pinHit": [
+        573.219761496141,
+        843.03750363508,
+        24.8583984375,
+        25.0888671875
+      ],
+      "original": "original01.jpg"
+    },
+    {
+      "id": "02",
+      "candidate": "02A",
+      "date": "03.14",
+      "city": "TAIPEI",
+      "verifiedCity": "NEW TAIPEI",
+      "title": "1st Fan Meeting in Taipei",
+      "lon": 121.5654,
+      "lat": 25.033,
+      "source": "HD_Originals/02_02A.jpg",
+      "display": "display02.webp",
+      "width": 1366,
+      "height": 2048,
+      "displayWidth": 560,
+      "displayHeight": 840,
+      "detail": "活动标题沿用 Taipei；场馆 Zepp New Taipei 在新北市。原稿粉色舞台造型照片另作有出处的补充。",
+      "pin": [
+        786.28,
+        744.72
+      ],
+      "pinHit": [
+        793.280308371141,
+        723.57754269758,
+        24.8583984375,
+        25.0888671875
+      ],
+      "cardHit": [
+        48,
+        1026,
+        247,
+        239
+      ],
+      "original": "original02.jpg"
+    },
+    {
+      "id": "03",
+      "candidate": "03A",
+      "date": "03.21",
+      "city": "MACAU",
+      "verifiedCity": "MACAU",
+      "title": "1st Fan Meeting in Macau",
+      "lon": 113.5439,
+      "lat": 22.1987,
+      "source": "HD_Originals/03_03A.jpg",
+      "display": "display03.webp",
+      "width": 1366,
+      "height": 1821,
+      "displayWidth": 600,
+      "displayHeight": 800,
+      "detail": "澳门旅游塔会展娱乐中心。图库里的现场与后台画面分开标记。",
+      "pin": [
+        702.86,
+        773.49
+      ],
+      "pinHit": [
+        678.860386496141,
+        779.34805051008,
+        24.8583984375,
+        25.0888671875
+      ],
+      "cardHit": [
+        295,
+        1028,
+        243,
+        235
+      ],
+      "original": "original03.jpg"
+    },
+    {
+      "id": "04",
+      "candidate": "04A",
+      "date": "04.18",
+      "city": "CHONGQING",
+      "verifiedCity": "CHONGQING",
+      "title": "Fansign in Chongqing",
+      "lon": 106.5516,
+      "lat": 29.563,
+      "source": "HD_Originals/04_04A.jpg",
+      "display": "display04.webp",
+      "width": 1365,
+      "height": 1820,
+      "displayWidth": 600,
+      "displayHeight": 800,
+      "detail": "3Plus 活动回顾及档案日期相符。重庆合照作为补充。",
+      "pin": [
+        630.14,
+        698.74
+      ],
+      "pinHit": [
+        594.139683371141,
+        676.59805051008,
+        24.8583984375,
+        25.0888671875
+      ],
+      "original": "original04.jpg"
+    },
+    {
+      "id": "05",
+      "candidate": "05A",
+      "date": "05.23–24",
+      "city": "METRO MANILA",
+      "verifiedCity": "METRO MANILA",
+      "title": "Fan Meeting in Manila",
+      "lon": 121.0437,
+      "lat": 14.676,
+      "source": "HD_Originals/05_05A.jpg",
+      "display": "display05.webp",
+      "width": 2000,
+      "height": 3000,
+      "displayWidth": 560,
+      "displayHeight": 840,
+      "detail": "UP Theater 位于奎松市，属大马尼拉。媒体证实两场。保留已明确标注 05.23 的原稿存档、05.24 的 GMA 报道候选，另有未细分场次的综合相册。",
+      "pin": [
+        780.85,
+        849.84
+      ],
+      "pinHit": [
+        788.849644308641,
+        841.69765988508,
+        24.8583984375,
+        25.0888671875
+      ],
+      "cardHit": [
+        540,
+        1028,
+        243,
+        235
+      ],
+      "original": "original05.jpg"
+    },
+    {
+      "id": "06",
+      "candidate": "06A",
+      "date": "06.20",
+      "city": "GUANGZHOU",
+      "verifiedCity": "GUANGZHOU",
+      "title": "Midsummer Dream Fansign",
+      "lon": 113.2644,
+      "lat": 23.1291,
+      "source": "HD_Originals/06_06A.jpg",
+      "display": "display06.webp",
+      "width": 1366,
+      "height": 2048,
+      "displayWidth": 560,
+      "displayHeight": 840,
+      "detail": "中文行程写广州，档案标题写 Guangdong，年度索引另有 Bangkok 标签冲突。保留广州及冲突记录。",
+      "pin": [
+        699.95,
+        764.04
+      ],
+      "pinHit": [
+        650.950230246141,
+        751.89785519758,
+        24.8583984375,
+        25.0888671875
+      ],
+      "original": "original06.jpg"
+    },
+    {
+      "id": "07",
+      "candidate": "07U",
+      "date": "08.22",
+      "city": "SINGAPORE",
+      "verifiedCity": "SINGAPORE",
+      "title": "1st Fan Meeting in Singapore",
+      "lon": 103.8198,
+      "lat": 1.3521,
+      "source": "HD_Originals/07_07U.jpg",
+      "display": "display07.webp",
+      "width": 736,
+      "height": 1104,
+      "displayWidth": 560,
+      "displayHeight": 840,
+      "detail": "Capitol Theatre。保留单人舞台与双人互动的不同角度。",
+      "pin": [
+        601.73,
+        985.08
+      ],
+      "pinHit": [
+        609.730503683641,
+        975.93789426008,
+        24.8583984375,
+        25.0888671875
+      ],
+      "cardHit": [
+        784,
+        1027,
+        245,
+        237
+      ],
+      "original": "original07.jpg"
+    },
+    {
+      "id": "08",
+      "candidate": "08U",
+      "date": "10.23",
+      "city": "TAIPEI",
+      "verifiedCity": "TAIPEI",
+      "title": "Love Meets You Fan Meeting",
+      "lon": 121.5654,
+      "lat": 25.033,
+      "source": "HD_Originals/08_08U.jpg",
+      "display": "display08.webp",
+      "width": 1280,
+      "height": 1706,
+      "displayWidth": 600,
+      "displayHeight": 800,
+      "detail": "Legacy TERA，台北市。与 03.14 不同场馆，设计可共用大台北区域锚点，但须保留场馆区分。",
+      "pin": [
+        786.28,
+        744.72
+      ],
+      "pinHit": [
+        793.280308371141,
+        745.57754269758,
+        24.8583984375,
+        25.0888671875
+      ],
+      "cardHit": [
+        50,
+        1257,
+        243,
+        235
+      ],
+      "original": "original08.jpg"
+    },
+    {
+      "id": "09",
+      "candidate": "09A",
+      "date": "11.14–15",
+      "city": "WUHAN",
+      "verifiedCity": "WUHAN",
+      "title": "Fansign in Wuhan",
+      "lon": 114.3054,
+      "lat": 30.5931,
+      "source": "HD_Originals/09_09A.jpg",
+      "display": "display09.webp",
+      "width": 2730,
+      "height": 4096,
+      "displayWidth": 560,
+      "displayHeight": 840,
+      "detail": "LenaMiu 图库标 11.14；公开摄影帖正文明确写 11.15 武汉签售，作为第二日现场线索。第二日帖的六张图片直连返回 403，保留原帖入口。主办方两日公告及第二日高清文件待补。",
+      "pin": [
+        710.78,
+        688.29
+      ],
+      "pinHit": [
+        701.780308371141,
+        661.14785519758,
+        24.8583984375,
+        25.0888671875
+      ],
+      "original": "original09.jpg"
+    },
+    {
+      "id": "10",
+      "candidate": "10C",
+      "date": "11.22",
+      "city": "BANGKOK",
+      "verifiedCity": "BANGKOK",
+      "title": "Girls Night Out Birthday Party",
+      "lon": 100.5018,
+      "lat": 13.7563,
+      "source": "HD_Originals/10_10C.jpg",
+      "display": "display10.webp",
+      "width": 800,
+      "height": 1200,
+      "displayWidth": 560,
+      "displayHeight": 840,
+      "detail": "Union Hall，Union Mall，曼谷。公告标题为 Girls Night Out（复数）。",
+      "pin": [
+        567.22,
+        859.18
+      ],
+      "pinHit": [
+        573.219761496141,
+        861.03750363508,
+        24.8583984375,
+        25.0888671875
+      ],
+      "cardHit": [
+        295,
+        1257,
+        243,
+        235
+      ],
+      "original": "original10.jpg"
+    },
+    {
+      "id": "11",
+      "candidate": "11F",
+      "date": "12.19–20",
+      "city": "HONG KONG",
+      "verifiedCity": "HONG KONG",
+      "title": "1st Fanmeeting in Hong Kong",
+      "lon": 114.1694,
+      "lat": 22.3193,
+      "source": "HD_Originals/11_11F.jpg",
+      "display": "display11.webp",
+      "width": 800,
+      "height": 1199,
+      "displayWidth": 560,
+      "displayHeight": 840,
+      "detail": "首日 Kitty Woo Stadium（东蒲），次日加场 TIDES。两日图片分册归档。",
+      "pin": [
+        709.36,
+        772.26
+      ],
+      "pinHit": [
+        712.360386496141,
+        778.11758176008,
+        24.8583984375,
+        25.0888671875
+      ],
+      "cardHit": [
+        540,
+        1257,
+        243,
+        235
+      ],
+      "original": "original11.jpg"
+    },
+    {
+      "id": "12",
+      "candidate": "12U",
+      "date": "12.26",
+      "city": "TOKYO",
+      "verifiedCity": "TOKYO",
+      "title": "Fan Benefit Tour in Tokyo",
+      "lon": 139.6917,
+      "lat": 35.6895,
+      "source": "HD_Originals/12_12U.jpg",
+      "display": "display12.webp",
+      "width": 1061,
+      "height": 1591,
+      "displayWidth": 560,
+      "displayHeight": 840,
+      "detail": "Fan Benefit Tour: Lena Miu in Tokyo。现场候选来自特典会相册，排除平安夜出行及圣诞写真。",
+      "pin": [
+        974.79,
+        636.56
+      ],
+      "pinHit": [
+        981.790073996141,
+        628.41738644758,
+        24.8583984375,
+        25.0888671875
+      ],
+      "cardHit": [
+        784,
+        1256,
+        245,
+        237
+      ],
+      "original": "original12.jpg"
+    }
+  ]
+}

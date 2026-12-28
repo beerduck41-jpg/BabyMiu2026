@@ -1,8 +1,10 @@
-import { displaySource, warmNext } from './asset-load.js';
-import { brands, birthdayPage, movie, heritage, viral, visual, nativeRect, wheelSpots, tapes, hongKongPage, milestone, fashion, legacyNext } from './review-pages.js';
-import cfg from './config.js';
+import { parisNextArtwork } from './annual-visuals.js?v=20261228-20';
+import { annualTravelPage, christmasPage } from './annual-additions.js?v=20261228-20';
+import { displaySource, warmNext } from './asset-load.js?v=20261228-20';
+import { brands, birthdayPage, movie, heritage, viral, visual, nativeRect, wheelSpots, tapes, hongKongPage, milestone, fashion, legacyNext } from './review-pages.js?v=20261228-20';
+import cfg from './config.js?v=20261228-20';
 import { music } from './audio.js';
-import { word, entry, renderCopy, textAssets } from './locale.js';
+import { word, entry, renderCopy, textAssets } from './locale.js?v=20261228-20';
 
 const canvas = document.querySelector('#canvas');
 const viewport = document.querySelector('#viewport');
@@ -19,10 +21,10 @@ let lifecycle;
 let pageCleanup = [];
 let frameScale = 1;
 
-const codes = Array.from({length:19},(_,i) => 'P' + String(i+1).padStart(2,'0'));
+const codes = [...Array.from({length:19},(_,i) => 'P' + String(i+1).padStart(2,'0')), 'P16A'];
 const pagePositions = new Map(cfg.pageOrder.map((id,index)=>[id,index+1]));
 function chapterLabel(id) {
-  return codes[pagePositions.get(id)-1] + ' · ' + entry(codes[id-1],'page-title');
+  return codes[id-1] + ' · ' + entry(codes[id-1],'page-title');
 }
 for (const id of cfg.pageOrder) chooser.add(new Option(chapterLabel(id), String(id)));
 chooser.addEventListener('change', () => navigate(Number(chooser.value), true));
@@ -158,7 +160,17 @@ function parisShow() {
   picture(canvas,art('P06Base'));
   const logo=picture(canvas,art('Logo'));
   const parisContext=stageContext();
-  reveal(logo,0,750).then(()=>{if(!parisContext.signal.aborted)nextPage(6);});
+  const arrow = picture(canvas,'./annual/P06/arrow.webp',parisNextArtwork);
+  const openNext = () => navigate(cfg.pageOrder[pagePositions.get(6)],true);
+  const [ax,ay,aw,ah] = parisNextArtwork;
+  const arrowTarget = hit(canvas,word('next'),[ax-23,ay-23,aw+46,ah+46],openNext);
+  arrowTarget.disabled=true;
+  reveal(arrow,180,420).then(()=>{if(!parisContext.signal.aborted)arrowTarget.disabled=false;});
+  reveal(logo,0,750).then(()=>{
+    if(parisContext.signal.aborted)return;
+    nextPage(6);
+    canvas.append(arrowTarget);
+  });
   fx(logo,[{transform:'translateY(0)'},{transform:'translateY(-6px)'},{transform:'translateY(0)'}],{duration:2500,easing:'ease-in-out',iterations:Infinity});
   const [x,y,w,h]=cfg.spots.P06Logo;
   hit(canvas,word('playParisFilm'),[x,y-8,w,h+10],()=>videoDialog(word('parisFilm'),media('paris.mp4'),{muted:true}));
@@ -496,7 +508,7 @@ async function firstFive(api,number) {
   if(number===1)return repairedCover(api);
   return repairedEditorial(api,number);
 }
-const staged={1:api=>firstFive(api,1),2:api=>firstFive(api,2),3:api=>firstFive(api,3),4:api=>firstFive(api,4),5:api=>firstFive(api,5),8:fashion,10:brands,12:tapes,13:birthdayPage,14:movie,15:heritage,16:hongKongPage,17:viral,18:milestone};
+const staged={1:api=>firstFive(api,1),2:api=>firstFive(api,2),3:annualTravelPage,4:api=>firstFive(api,4),5:api=>firstFive(api,5),8:fashion,10:brands,12:tapes,13:birthdayPage,14:movie,15:heritage,16:hongKongPage,17:viral,18:milestone,20:christmasPage};
 const special={6:parisShow,7:album,9:reminder,11:stageArchive,19:ending};
 function nextPage(number, exactRect) {
   const rect=exactRect??cfg.nav[number]??(number===6?[695,1795,340,95]:null);
@@ -509,7 +521,7 @@ function stageContext(){
   return {canvas, picture, fx, button, bounds, hit, gallery, dialog, music, videoDialog, word, entry, renderCopy,
     screens:cfg.screens, signal:lifecycle.signal, reduced, scale:()=>frameScale, later,
     cleanup:fn=>pageCleanup.push(fn), bindVideo:video=>pageCleanup.push(music.bind(video)),
-    tiktokPlayer, next:nextPage,
+    tiktokPlayer, next:nextPage, dialog,
     announce:value=>{announcement.textContent=value;}};
 }
 function navigate(n, addHistory=false){

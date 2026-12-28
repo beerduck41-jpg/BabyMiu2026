@@ -1,8 +1,10 @@
+import { headerArtwork } from './annual-visuals.js?v=20261228-20';
 // Warm display assets only. Archive originals and media stay on demand.
 import { variants } from './display-assets.js';
 
 export function displaySource(path) {
   const key = path.startsWith('./') ? path : './' + path;
+  if (headerArtwork[key]) return headerArtwork[key];
   const variant = variants[key];
   if (!variant) return path;
   const viewport = document.getElementById('viewport');
@@ -57,10 +59,10 @@ export function warmImages(paths, signal, max = 2) {
 const critical = [
   ['fix521/S01-base.webp','fix521/S01-title.webp','fix521/S01-hero.webp'],
   ['fix521/S02-base.webp','fix521/S02-head.webp','fix521/S02-title.webp','fix521/S02-hero.webp'],
-  ['fix521/S03-base.webp','fix521/S03-head.webp','fix521/S03-title.webp','fix521/S03-hero.webp'],
+  ['annual/P03/base.webp','annual/P03/map.webp','annual/P03/hero.webp','annual/P03/display01.webp'],
   ['fix521/S04-base.webp','fix521/S04-title.webp','fix521/S04-hero.webp'],
   ['fix521/S05-base.webp','fix521/S05-head.webp','fix521/S05-title.webp'],
-  ['art/P06Base.webp','art/Logo.webp'],
+  ['art/P06Base.webp','art/Logo.webp','annual/P06/arrow.webp'],
   ['native/legacy-base-07.webp','native/p07-initial-deck.webp','art/poem1.webp'],
   ['native/R08-base.webp','native/R08-head.webp','native/R08-title.webp'],
   ['native/legacy-base-09.webp','art/P09Title.webp','art/P09Main.webp'],
@@ -74,6 +76,7 @@ const critical = [
   ['native/R17-base.webp','native/R17-head.webp','native/R17-pretty.webp'],
   ['native/R18-base.webp','native/R18-head.webp','native/R18-title.webp'],
   ['native/R19-base.webp','art/Year26.webp','native/wheel-latest.webp'],
+  ['./annual/P16A/base.webp','./annual/P16A/merry.webp','./annual/P16A/hero.webp'],
 ];
 
 function whenIdle(callback, signal) {
@@ -91,7 +94,8 @@ export function warmNext(page, following, signal) {
   whenIdle(async () => {
     const quality = connectionQuality();
     if (signal.aborted || !quality) return;
-    await warmImages(critical[page - 1].slice(0, quality === 1 ? 1 : 3), signal, 1);
+    const budget = quality === 1 ? 1 : page === 3 ? 4 : 3;
+    await warmImages(critical[page - 1].slice(0, budget), signal, 1);
     if (!following || signal.aborted || connectionQuality() !== 3) return;
     whenIdle(() => {
       if (connectionQuality() === 3) warmImages(critical[following - 1].slice(0, 1), signal, 1);

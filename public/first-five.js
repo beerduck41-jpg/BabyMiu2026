@@ -1,4 +1,4 @@
-import { warmImages } from './asset-load.js';
+import { warmImages } from './asset-load.js?v=20261228-20';
 const root='./fix521/';
 const data=await fetch(root+'objects.json').then(response=>{
   if(!response.ok)throw new Error('前五页图层坐标无法读取');

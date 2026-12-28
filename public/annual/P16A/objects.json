@@ -1,0 +1,225 @@
+{
+  "id": "P16A",
+  "objects": {
+    "base": {
+      "file": "base.webp",
+      "rect": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "illustratorIds": [
+        "1209",
+        "1208",
+        "1207",
+        "1200",
+        "634"
+      ]
+    },
+    "merry": {
+      "file": "merry.webp",
+      "rect": [
+        40,
+        80,
+        467,
+        208
+      ],
+      "illustratorIds": [
+        "1211"
+      ]
+    },
+    "christmas": {
+      "file": "christmas.webp",
+      "rect": [
+        40,
+        262,
+        562,
+        172
+      ],
+      "illustratorIds": [
+        "1213"
+      ]
+    },
+    "japan": {
+      "file": "japan.webp",
+      "rect": [
+        42,
+        397,
+        478,
+        165
+      ],
+      "illustratorIds": [
+        "1215"
+      ]
+    },
+    "hero": {
+      "file": "hero.webp",
+      "rect": [
+        0,
+        1016,
+        638,
+        804
+      ],
+      "illustratorIds": [
+        "1202"
+      ]
+    },
+    "nav": {
+      "file": "nav.webp",
+      "rect": [
+        544,
+        1824,
+        78,
+        79
+      ],
+      "illustratorIds": [
+        "3224"
+      ]
+    },
+    "info": {
+      "file": "info.webp",
+      "rect": [
+        46,
+        511,
+        553,
+        144
+      ],
+      "illustratorIds": [
+        "1230",
+        "1229",
+        "1219",
+        "1218",
+        "1217"
+      ]
+    },
+    "date": {
+      "file": "date.webp",
+      "rect": [
+        41,
+        1676,
+        572,
+        207
+      ],
+      "illustratorIds": [
+        "1239",
+        "1238",
+        "1236",
+        "1234",
+        "1232"
+      ]
+    },
+    "paragraph1": {
+      "file": "paragraph1.webp",
+      "rect": [
+        46,
+        672,
+        554,
+        81
+      ],
+      "illustratorIds": [
+        "1221"
+      ]
+    },
+    "paragraph2": {
+      "file": "paragraph2.webp",
+      "rect": [
+        46,
+        776,
+        532,
+        121
+      ],
+      "illustratorIds": [
+        "1223"
+      ]
+    },
+    "paragraph3": {
+      "file": "paragraph3.webp",
+      "rect": [
+        46,
+        920,
+        500,
+        41
+      ],
+      "illustratorIds": [
+        "1225"
+      ]
+    },
+    "paragraph4": {
+      "file": "paragraph4.webp",
+      "rect": [
+        46,
+        971,
+        387,
+        47
+      ],
+      "illustratorIds": [
+        "1231",
+        "1227"
+      ]
+    }
+  },
+  "navHit": [
+    529,
+    1810,
+    108,
+    108
+  ],
+  "viewport": [
+    659,
+    36,
+    382,
+    1848
+  ],
+  "photos": [
+    {
+      "label": "粉底圣诞全身写真",
+      "offset": 0,
+      "width": 382,
+      "height": 448,
+      "original": "full1.png",
+      "display": "photo1.webp"
+    },
+    {
+      "label": "红底小老虎全身写真",
+      "offset": 462,
+      "width": 382,
+      "height": 422,
+      "original": "full2.jpg",
+      "display": "photo2.webp"
+    },
+    {
+      "label": "红底小老虎特写",
+      "offset": 898,
+      "width": 382,
+      "height": 405,
+      "original": "full3.jpg",
+      "display": "photo3.webp"
+    },
+    {
+      "label": "飞机自拍",
+      "offset": 1317,
+      "width": 382,
+      "height": 365,
+      "original": "full4.jpg",
+      "display": "photo4.webp"
+    },
+    {
+      "label": "日本街头双人合照",
+      "offset": 1696,
+      "width": 382,
+      "height": 416,
+      "original": "full5.png",
+      "display": "photo5.webp"
+    },
+    {
+      "label": "日本街头双人自拍",
+      "offset": 2126,
+      "width": 382,
+      "height": 420,
+      "original": "full6.png",
+      "display": "photo6.webp"
+    }
+  ],
+  "length": 2560
+}

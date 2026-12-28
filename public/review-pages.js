@@ -1,4 +1,4 @@
-import { displaySource, warmImages } from './asset-load.js';
+import { displaySource, warmImages } from './asset-load.js?v=20261228-20';
 const file = './native/';
 const artwork = await fetch(file + 'objects.json').then(response => {
   if (!response.ok) throw new Error('无法加载 V5.2 图层坐标。');
@@ -14,7 +14,8 @@ const cityCards = [
   ['chongqing', [767, 1001, 293, 320]],
   ['manila', [489, 1141, 292, 360]],
 ];
-const brandOffsets = [0, 326, 652, 992.601, 1318.601];
+const brandOffsets = [0, 326, 652, 992.601, 1318.601, 1648, 1974];
+const brandTrackLength = 2300;
 const wishBox = [769, 1256, 218, 39];
 const statBox = [557, 1257, 468, 100];
 
@@ -94,7 +95,7 @@ async function finish(api, number) {
   if (!api.signal.aborted) api.next(number);
 }
 
-function makeTrack(api, {
+export function makeTrack(api, {
   name, viewport, entries, axis = 'x', length, speed, wheel = false, onSelect, locked = false,
 }) {
   const horizontal = axis === 'x';
@@ -253,21 +254,24 @@ export async function brands(api) {
   const entries = labels.map((label, i) => ({
     label, offset: brandOffsets[i], width: 306, height: 490,
     thumbnail: file + 'brand-' + (i + 1) + '.webp',
-    src: file + 'brand-full-' + (i + 1) + '.webp',
+    src: file + 'brand-full-' + (i + 1) + (i < 5 ? '.webp' : '.jpg'),
   }));
   const track = makeTrack(api, {
-    name: 'brand-track', viewport: [61, 631, 1019, 490], entries, length: 1648, speed: 29,
+    name: 'brand-track', viewport: [61, 631, 1019, 490], entries, length: brandTrackLength, speed: 29,
     onSelect: (index, done) => api.gallery(entries, index, done, api.word('brandArchive')),
   });
   await Promise.all([...track.node.querySelectorAll('img')].map(image => image.decode()));
-  // Each original card enters once. The second set supplies the loop seam.
   const tiles = [...track.node.querySelectorAll('.review-tile')];
-  for (let i = 0; i < entries.length; i++) {
-    tiles[i].style.opacity = '0';tiles[i + entries.length].style.opacity = '0';
-    tiles[i].disabled = true;tiles[i + entries.length].disabled = true;
+  for (const tile of tiles) {
+    tile.style.opacity = '0';
+    tile.disabled = true;
   }
-  for (let i = 0; i < entries.length && !api.signal.aborted; i++) {
-    await Promise.all([tiles[i], tiles[i + entries.length]].map(async tile => {
+  // Keep the five original beats. The new offscreen cards share the fifth beat.
+  const finalBeat = 4;
+  for (let i = 0; i <= finalBeat && !api.signal.aborted; i++) {
+    const indices = i === finalBeat ? entries.slice(i).map((_, index) => i + index) : [i];
+    const batch = indices.flatMap(index => [tiles[index], tiles[index + entries.length]]);
+    await Promise.all(batch.map(async tile => {
       tile.style.opacity = '1';
       await arrive(api, tile, 220);
       tile.disabled = false;
@@ -699,7 +703,7 @@ export async function milestone(api) {
     const first=performance.now(), cancel=()=>{cancelAnimationFrame(id);resolve();};
     let id;
     function frameAt(time) {
-      const progress=Math.min(1,(time-first)/2000), count=1.5*(1-(1-progress)**3);
+      const progress=Math.max(0,Math.min(1,(time-first)/2000)), count=1.5*(1-(1-progress)**3);
       draw(progress===0?'0':count.toFixed(1)+'M');
       if(progress===1){api.signal.removeEventListener('abort',cancel);resolve();}
       else id=requestAnimationFrame(frameAt);
